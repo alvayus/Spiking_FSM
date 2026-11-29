@@ -37,8 +37,9 @@ together:
 * direct: no state can be entered by two AND gates for the same input spikes, nor left
   and entered at once (always, in deterministic machines).  N1 is the OR of the AND gates
   that enter the state, excited by them directly.
-* inhibition-based: otherwise, N1 is the output of an inhibition-based OR gate, one step
-  later.
+* inhibition-based: otherwise, every N1 fires one step later: in a state that two AND gates
+  can enter for the same input spikes, N1 is the output of an inhibition-based OR gate; in
+  the others, N1 is excited by the AND gates that enter the state one step later (their +1).
 
 Timing, in steps after input spikes at step e:
 
@@ -175,12 +176,12 @@ class Netlist:
 
 
 def build(spec: dict) -> Netlist:
-    """Build the spiking network that implements ``spec``: the cheapest (fewest neurons, then
-    fewest synapses) of the variants with and without OP telling that a state was left, and
+    """Build the spiking network that implements ``spec``: the cheapest (fewest synapses, then
+    fewest neurons) of the variants with and without OP telling that a state was left, and
     with and without input neurons of the Alt. OR as the input one step later."""
     s = normalise(spec)
     nets = [_build(s, use_op, use_rel) for use_op in (False, True) for use_rel in (False, True)]
-    return min(nets, key=lambda n: (len(n.neurons), len(n.conns)))
+    return min(nets, key=lambda n: (len(n.conns), len(n.neurons)))
 
 
 def _build(s, use_op, use_rel):
@@ -593,8 +594,14 @@ class _Builder:
             if ent and self.direct:                              # OR gate of exclusive inputs: N1 itself
                 for x in ent:
                     self.con(self.N(x), n1, "exc", self.t_set - T_TERM)
-            elif ent:                                            # inhibition-based OR gate
-                self.nors[sid] = self.inhibition_or(ent, n1, f"NOR set {self.names[sid]}", sid=sid, role="set")
+            elif ent:
+                if self.m["ent"][sid] <= 1:                      # exclusive inputs, one step later: their +1
+                    for t in self.trans:
+                        if t["to"] == sid:
+                            for k in range(len(t["options"])):
+                                self.con(self.N(self.relay(t, k)), n1, "exc", self.t_set - T_TERM - 1)
+                else:                                            # inhibition-based OR gate
+                    self.nors[sid] = self.inhibition_or(ent, n1, f"NOR set {self.names[sid]}", sid=sid, role="set")
                 if sid in self.not_st:                           # entered 3 steps before: not in the latch yet
                     for t in self.trans:
                         if t["to"] == sid:

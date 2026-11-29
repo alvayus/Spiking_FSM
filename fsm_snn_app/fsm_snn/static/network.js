@@ -41,14 +41,14 @@ const NET_DESC = {
   relay: "Input neuron of the Alt. OR (alternative OR gate): excited by its input and inhibited by the inputs before it, so it fires when its input spikes and no earlier input does, and only one excites OP. The one of the first input is also that input one step later; another one can be it for the terms that negate the inputs before it.",
   delay: "OP one step later (t + 3): the operation signal of the AND gates without a positive input.",
   delay_line: "Repeats its source one step later. Every synapse has a delay of one step, so chains of these neurons bring a signal to the step where it is needed; each is shared by all the synapses that use it.",
-  term_relay: "The AND gates of a term one step later (t + 5). It tells that the term fired to the NOT gate of the state it enters (with an Inh.-based OR, whose N1 fires one step late) and, in the parallel implementation, to the AND gates of the states it leaves or enters.",
+  term_relay: "The AND gates of a term one step later (t + 5). Where the states are set one step later (t + 6), it sets (N1) the state it enters when no other term can enter it at the same time, and tells the NOT gate of that state that it was entered; in the parallel implementation, it also tells the AND gates of the states it leaves or enters that it fired.",
   reset_relay: "Reset + 1 (parallel implementation, t + 5): it tells the AND gates of the state that it was left 2 steps before, which the latch does not show yet. The AND gates that enter the state at the same time inhibit it (entering wins). In a state that every input event leaves, it is OP, delayed.",
   not_input: "NOT gate of an input (Fig. 1a), Ā + 3: excited by OP and inhibited by the input, it fires at t + 3 when other inputs spike but this one does not.",
   not_state: "NOT gate of a state (S̄): excited by OP and inhibited by the latch of the state (and, in the parallel implementation, by the AND gates that entered it 2 steps before). It fires at t + 3 when the state is not active, and inhibits the AND gates that leave it.",
   term: "AND gate of a term of a transition (Fig. 1c), at t + 4: inhibited by the NOT gates of its positive inputs, by its negated inputs and by the NOT gate of its source state. Its operation signal is its first positive input (delayed) or OP + 1. It sets the destination (N1) and resets the source (N2, N3). In the parallel implementation a term has a latch case (the state was already active) and bypass t−1 cases (the state was entered with the previous input spikes; excited by the AND gates that entered it, one case per group of them, with priority), and at most one fires.",
   no_event: "Bypass guard ¬OP(t) ∧ OP(t − 1): it fires when there were input spikes one step before and there are none now, and cancels the bypasses t−1, so that they never fire on their own.",
   nor: "NOR gate of an Inh.-based OR (Fig. 1b): excited by OP + 2 and inhibited by the AND gates that enter the state; when none of them fired, it inhibits N1, which OP + 3 excites. Only used where those AND gates can fire together.",
-  set: "Set neuron N1 of the latch (Fig. 1d): the OR of the AND gates that enter the state (directly, or through an Inh.-based OR), and init in the states active at start. It starts the ring; it inhibits itself and the ring inhibits it, so an active state is not set again. The state is active while N1, N2 or N3 fires.",
+  set: "Set neuron N1 of the latch (Fig. 1d): the OR of the AND gates that enter the state (directly, through their +1 when the states are set one step later, or through an Inh.-based OR where two of them can fire together), and init in the states active at start. It starts the ring; it inhibits itself and the ring inhibits it, so an active state is not set again. The state is active while N1, N2 or N3 fires.",
   ring: "Ring neurons N2 ↔ N3 of the latch (Fig. 1d): they excite each other and keep the state active, and inhibit the NOT gate of the state. The Reset stops them: the AND gates that leave the state or, when every input event leaves it, OP.",
   output: "Output: the OR of the AND gates that enter accepting states (pattern found).",
 };
@@ -620,22 +620,22 @@ function routeWires(wires, nodes, all, obstacles = [], limits = { after: {}, bef
     const gP = gapAfter(P.major), gQ = gapAfter(Q.major) - 1;
     let plan;
     if (gP === gQ) plan = [{ g: gP, y1: ys, y2: yt }];
-    else if (!blocked(e.start[0], chan(gQ)[0], ys, P, Q) && !takenBy(e, ys, e.start[0], chan(gQ)[0])) {    // turn late
+    else if (!blocked(e.start[0], chan(gQ)[0], ys, P, Q) && !takenBy(e, ys, e.start[0], chan(gQ)[1])) {    // turn late
       plan = [{ g: gQ, y1: ys, y2: yt }];
-      streets.push({ y: ys, x0: e.start[0], x1: chan(gQ)[0], from: e.from, rec: e.rec });
-    } else if (!blocked(chan(gP)[1], e.end[0], yt, P, Q) && !takenBy(e, yt, chan(gP)[1], e.end[0])) {     // turn early
+      streets.push({ y: ys, x0: e.start[0], x1: chan(gQ)[1], from: e.from, rec: e.rec });   // up to any lane of the channel
+    } else if (!blocked(chan(gP)[1], e.end[0], yt, P, Q) && !takenBy(e, yt, chan(gP)[0], e.end[0])) {     // turn early
       plan = [{ g: gP, y1: ys, y2: yt }];
-      streets.push({ y: yt, x0: chan(gP)[1], x1: e.end[0], from: e.from, rec: e.rec });
+      streets.push({ y: yt, x0: chan(gP)[0], x1: e.end[0], from: e.from, rec: e.rec });
     }
     else {                                                                                       // free street
       const xa = chan(gP)[1], xb = chan(gQ)[0];
       const cands = [ys, yt];
       for (const n of all) if (n.x > xa && n.x < xb) cands.push(n.y - CLEAR - 3, n.y + CLEAR + 3);
-      for (const s of streets) if (s.x0 < xb && xa < s.x1) cands.push(s.y - 7, s.y + 7);
-      const free = cands.filter((y) => !blocked(xa, xb, y, P, Q) && !takenBy(e, y, xa, xb));
+      for (const s of streets) if (s.x0 < chan(gQ)[1] && chan(gP)[0] < s.x1) cands.push(s.y - 7, s.y + 7);
+      const free = cands.filter((y) => !blocked(xa, xb, y, P, Q) && !takenBy(e, y, chan(gP)[0], chan(gQ)[1]));
       const yf = free.sort((a, b) => Math.abs(a - ys) + Math.abs(a - yt) - Math.abs(b - ys) - Math.abs(b - yt))[0] ?? (ys + yt) / 2;
       plan = [{ g: gP, y1: ys, y2: yf }, { g: gQ, y1: yf, y2: yt }];
-      streets.push({ y: yf, x0: xa, x1: xb, from: e.from, rec: e.rec });
+      streets.push({ y: yf, x0: chan(gP)[0], x1: chan(gQ)[1], from: e.from, rec: e.rec });
     }
     e.plan = plan;
     for (const v of plan) (verticals[v.g] = verticals[v.g] || []).push(Object.assign(v, { e }));

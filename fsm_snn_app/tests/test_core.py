@@ -69,11 +69,13 @@ def test_counts_paper_simple():
     c = summary(dict(S.template_simple(), architecture="pipelined"))
     assert c["states"] == 3 and c["neurons"] > 0
     # SGf and SGb together leave S2 for S0 and S1 (non-deterministic): the OR gates that set
-    # the states are inhibition-based. 3 latches (9) + 2 input neurons of the alternative OR
-    # + OP + 3 S̄ + 4 AND gates + 3 NOR gates + 4 delay neurons of the transitions
+    # the states are set one step later. Only S1 can be entered by two AND gates at once (an
+    # inhibition-based OR gate); S0 and S2 are set by the +1 of the AND gate that enters them.
+    # 3 latches (9) + 2 input neurons of the alternative OR + OP + 3 S̄ + 4 AND gates
+    # + 1 NOR gate + 4 delay neurons of the transitions
     # + delay neurons SGf +2 +3, SGb +1 +2 +3, OP +1 +2 +3 (SGf +1 is its input neuron of OP)
     assert c["set_mode"] == "inhibition"
-    assert c["neurons"] == 9 + 2 + 1 + 3 + 4 + 3 + 4 + 8
+    assert c["neurons"] == 9 + 2 + 1 + 3 + 4 + 1 + 4 + 8
     # deterministic (S2 -> S0 on SGf and not SGb): Set excited directly by the AND gates
     det = S.template_simple()
     det["transitions"][2]["options"] = [{"SGf": "on", "SGb": "off"}]
