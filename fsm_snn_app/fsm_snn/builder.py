@@ -586,7 +586,6 @@ class _Builder:
     def finish(self):
         """Set (N1), reset (N2, N3) and Output."""
         net = self.net
-        self.nors = {}
         self._relay = {}
         for sid in self.names:
             n1, a, b = net.latches[sid]
@@ -601,7 +600,7 @@ class _Builder:
                             for k in range(len(t["options"])):
                                 self.con(self.N(self.relay(t, k)), n1, "exc", self.t_set - T_TERM - 1)
                 else:                                            # inhibition-based OR gate
-                    self.nors[sid] = self.inhibition_or(ent, n1, f"NOR set {self.names[sid]}", sid=sid, role="set")
+                    self.inhibition_or(ent, n1, f"NOR set {self.names[sid]}", sid=sid, role="set")
                 if sid in self.not_st:                           # entered 3 steps before: not in the latch yet
                     for t in self.trans:
                         if t["to"] == sid:
