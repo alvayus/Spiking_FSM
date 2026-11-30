@@ -8,3 +8,6 @@ __pycache__/
 # revised manuscript (under review): kept local
 docs/manuscript_revised.pdf
 docs/manuscript_revised/
+docs/review_points.pdf
+docs/response_to_reviewers.pdf
+docs/response_to_reviewers/
