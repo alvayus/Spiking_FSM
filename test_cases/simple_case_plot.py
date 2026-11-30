@@ -70,7 +70,7 @@ if __name__ == '__main__':
         plt.xlim([t_min, t_max])
         plt.ylim([-1, row])
         if reduce_states:
-            plt.yticks(range(0, 5), labels=["SG1", "SG2", "S0", "S1", "S2"])
+            plt.yticks(range(0, 5), labels=["SGf", "SGb", "S0", "S1", "S2"])
         plt.xlabel('Time (ms)')
 
         plt.tight_layout()

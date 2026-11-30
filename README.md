@@ -4,7 +4,7 @@ This repository has the code for implementing finite state machines (FSMs) as sp
 
 | Folder | Contents |
 | --- | --- |
-| [`experiments/`](experiments) | PyNN/SpiNNaker experiments of the original submission: the simple FSM, the complex-case pattern detector, maximum-frequency tests and plots. |
+| [`test_cases/`](test_cases) | PyNN/SpiNNaker experiments of the test cases of the paper (formerly `experiments/`): the simple FSM, the complex-case pattern detector, maximum-frequency tests and plots. |
 | [`fsm_snn_app/`](fsm_snn_app) | **Spiking FSM builder**: a web application to design an FSM visually, generate its spiking network automatically and simulate it. |
 
 ## Spiking FSM builder
@@ -183,7 +183,7 @@ python tests/test_codegen.py     # the readable PyNN code builds exactly the sim
 
 ### Known limitations
 
-* **Synaptic weights.** Every synapse has weight 1.0 nA (excitatory and inhibitory, as in `experiments/`), with the neuron parameters of Table 1, in [`fsm_snn/pynn_runner.py`](fsm_snn_app/fsm_snn/pynn_runner.py).
+* **Synaptic weights.** Every synapse has weight 1.0 nA (excitatory and inhibitory, as in `test_cases/`), with the neuron parameters of Table 1, in [`fsm_snn/pynn_runner.py`](fsm_snn_app/fsm_snn/pynn_runner.py).
 * **Time step.** The gates need each neuron to forget its input within one step (Table 1, τ = 0.1 ms, is for a 1 ms step), so for SpiNNaker the time constants and the capacitance of Table 1 are scaled with the time step: the network then gives the same spikes, counted in steps, for any step (checked with 0.1, 0.5, 2 and 5 ms). Below 1 ms SpiNNaker runs slower than real time (`time_scale_factor`). The Ideal simulator gives the same result for any time step.
 * **Cancelling.** Any simulation that lasts more than a moment can be cancelled from the page (the Ideal simulator checks every 1000 steps). A SpiNNaker simulation is never killed (that could leave the board unusable): it stops at its next safe point (before the run, between pieces of 2000 steps, or before reading the recordings) and closes sPyNNaker with `sim.end()`. Loading the network on the board, inside the first piece of the run, cannot be interrupted.
 * **Implementations.** The pipelined network needs input spikes at least 3τ apart; the parallel one (bypasses) accepts them 1τ apart for any machine, at the cost of more neurons and synapses: for example 36 neurons and 120 synapses for the simple FSM (pipelined: 23 and 60) and 68 and 234 for the pattern detector (pipelined: 50 and 122), delay lines included and spike sources excluded. Both have been checked against the reference automaton with random machines and random trains on the Ideal simulator, and spike for spike against SpiNNaker.
