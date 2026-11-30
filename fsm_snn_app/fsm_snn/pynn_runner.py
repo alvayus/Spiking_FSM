@@ -124,7 +124,8 @@ def run_pynn(netlist, trains, backend="spinnaker", dt=1.0, duration_steps=None,
         done = 0
         while done < duration_steps:
             n = min(RUN_CHUNK_STEPS, duration_steps - done)
-            sim.run(float(n) * dt)
+            # rounded: 163 * 0.9 = 146.70000000000002 ms would run one step more
+            sim.run(round(n * dt, 6))
             done += n
             if stop():
                 raise SimulationCancelled()
@@ -132,7 +133,8 @@ def run_pynn(netlist, trains, backend="spinnaker", dt=1.0, duration_steps=None,
         spikes = {}
         for k, train in enumerate(data.segments[0].spiketrains):
             idx = int(train.annotations.get("source_index", k))
-            spikes[idx] = sorted(int(round(float(t) / dt)) for t in train.magnitude)
+            steps = (int(round(float(t) / dt)) for t in train.magnitude)
+            spikes[idx] = sorted(s for s in steps if s < duration_steps)
     finally:
         try:                 # leave the simulator ready for the next run
             sim.end()

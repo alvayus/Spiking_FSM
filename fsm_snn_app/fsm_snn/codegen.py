@@ -308,7 +308,7 @@ def generate_code(spec: dict, params: dict | None = None, simulation: bool = Fal
     w('    pop.record("spikes")')
     if simulation and net.output is not None:
         w(f'{where[net.output][0]}.record("spikes")')
-    w("sim.run(DURATION * DT)")
+    w("sim.run(round(DURATION * DT, 6))   # rounded, or e.g. 163 * 0.9 ms would run one step more")
     w("")
     w('trains = {k: pop.get_data("spikes").segments[0].spiketrains for k, pop in recorded.items()}')
     w("active_steps = {}")
