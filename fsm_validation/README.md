@@ -58,7 +58,7 @@ Fields of `random_fsms.jsonl`:
 | --- | --- |
 | `k`, `arch` | Number of the FSM (0 to 499) and implementation |
 | `neurons`, `synapses`, `steps` | Size of the network and simulated time steps |
-| `ideal_ref` | The ideal simulator matches the reference automaton: active states, final state, detections and the expected spikes of every signal shown in the application |
+| `ideal_ref` | The ideal simulator matches the reference automaton: active states after each event, final state, detections and the expected spikes of every signal shown in the application. The active states after each event are obtained from the transitions that the network triggers (spikes of its AND gates), because a state that lasts a single event may never reach its latch |
 | `spinn_ref` | The same check for SpiNNaker |
 | `differing` | Number of neurons whose spikes differ between SpiNNaker and the ideal simulator |
 | `overexcited` | Times that a neuron receives two or more excitatory spikes in the same time step (ideal simulator) |
