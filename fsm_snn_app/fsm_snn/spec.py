@@ -225,7 +225,7 @@ def _line_layout(n, x0=110, y=270, dx=None):
 
 
 def template_simple() -> dict:
-    """Simple deterministic FSM of the manuscript (Sec. 3.2, Fig. 2)."""
+    """Simple FSM of the manuscript (Sec. 3.1, Fig. 2)."""
     pos = _circle_layout(3, r=160)
     states = [dict(id=f"s{k}", name=f"S{k}", x=pos[k][0], y=pos[k][1],
                    initial=(k == 0), accepting=False) for k in range(3)]
@@ -240,7 +240,7 @@ def template_simple() -> dict:
 
 
 def template_detector() -> dict:
-    """Pattern detector of the manuscript: A -> (C+D)·B' -> B·C (Sec. 3.3)."""
+    """Pattern detector of the manuscript: A -> (C+D)·B' -> B·C (Sec. 3.2)."""
     pos = _line_layout(4, x0=130, dx=200)
     names = ["S0", "S1", "S2", "Detected"]
     states = []

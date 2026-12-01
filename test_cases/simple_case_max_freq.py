@@ -1,7 +1,6 @@
 import os
 import pickle
 
-import numpy as np
 import pyNN.spiNNaker as sim
 from matplotlib import pyplot as plt
 

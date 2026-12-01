@@ -1,4 +1,3 @@
-import os
 import pickle
 from tkinter import Tk
 from tkinter.filedialog import askopenfilename

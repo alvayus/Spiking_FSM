@@ -3,8 +3,6 @@ import pickle
 from tkinter import Tk
 from tkinter.filedialog import askopenfilename
 
-import numpy as np
-import pyNN.spiNNaker as sim
 from matplotlib import pyplot as plt
 
 if __name__ == '__main__':

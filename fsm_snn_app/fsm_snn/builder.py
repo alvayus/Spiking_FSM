@@ -35,8 +35,9 @@ Two set modes, chosen for each machine by exploring the sets of states that can 
 together:
 
 * direct: no state can be entered by two AND gates for the same input spikes, nor left
-  and entered at once (always, in deterministic machines).  N1 is the OR of the AND gates
-  that enter the state, excited by them directly.
+  and entered at once (always, in deterministic machines without redundant transitions
+  between the same two states).  N1 is the OR of the AND gates that enter the state,
+  excited by them directly.
 * inhibition-based: otherwise, every N1 fires one step later: in a state that two AND gates
   can enter for the same input spikes, N1 is the output of an inhibition-based OR gate; in
   the others, N1 is excited by the AND gates that enter the state one step later (their +1).
@@ -111,7 +112,7 @@ def timing(direct: bool, direct_output: bool) -> dict:
                 stop_latency=T_RESET - 1, ready_step=INIT_STEP + 1, set_step=t_set)
 
 
-TIMING = {a: timing(True, True) for a in ARCHITECTURES}      # deterministic machines (most common)
+TIMING = {a: timing(True, True) for a in ARCHITECTURES}      # direct set (most common)
 
 
 def architecture(spec: dict) -> str:

@@ -9,11 +9,18 @@ the same input spikes. Three things are compared, event by event:
   * app:      the network of the application, on SpiNNaker (or the Ideal simulator);
   * expected: the FSM itself (the reference automaton of the application).
 
-A state is read from the spikes of its latch ring. For each input event, the
-active states some steps after it (the latency of each network, chosen as the one
-that agrees best and reported) are compared with the states the FSM is in after
-the event. A figure per run and a summary are written to
-fsm_snn_app/designs/paper_comparison/.
+A state is read from the spikes of its latch (paper: ring; app: N1 and ring). For each
+input event, the active states some steps after it (the latency of each network, chosen
+as the one that agrees best and reported) are compared with the states the FSM is in
+after the event. A state that lasts a single event may never reach its latch, although
+the following transitions take it into account, so with close events this agreement can
+be low even if the network is right. For this reason, two more values are used:
+
+  * transitions: agreement of the application's network with the FSM, with the states
+    given by the transitions that it triggers (as in the validation of the application);
+  * detections of the pattern detector: spikes of T2 in both networks.
+
+A figure per run and a summary are written to fsm_snn_app/designs/paper_comparison/.
 
     python app_vs_paper.py                    # app on SpiNNaker
     python app_vs_paper.py --backend ideal    # app on the Ideal simulator
@@ -33,8 +40,8 @@ APP = os.path.join(HERE, "..", "fsm_snn_app")
 sys.path.insert(0, APP)
 
 from fsm_snn import backends                                # noqa: E402
-from fsm_snn.analysis import _fsm_intervals, _state_spikes  # noqa: E402
-from fsm_snn.builder import MIN_EVENT_GAP, build            # noqa: E402
+from fsm_snn.analysis import _fsm_intervals, _state_spikes, analyse  # noqa: E402
+from fsm_snn.builder import build                           # noqa: E402
 from fsm_snn.inputs import events_from_trains               # noqa: E402
 from fsm_snn.reference import run_reference                 # noqa: E402
 from fsm_snn.spec import normalise                          # noqa: E402
@@ -49,9 +56,10 @@ EXPERIMENTS = [
     ("simple_case_max_freq_2ms", "simple_FSM_forward.json", 100, "Simple FSM, maximum frequency: SG1 every 2 ms"),
     ("simple_case_max_freq_1ms", "simple_FSM_forward.json", 100, "Simple FSM, maximum frequency: SG1 every 1 ms"),
     ("complex_case", "pattern_detector.json", 500, "Pattern detector, inputs A-D 1-49 ms apart"),
-    ("complex_case_v2_max_freq", "pattern_detector.json", 500, "Pattern detector, maximum frequency (1-5 ms apart)"),
+    ("complex_case_v2_max_freq", "pattern_detector.json", 500, "Pattern detector, maximum frequency (A every 1 ms, B-D up to 2, 3 and 4 ms apart)"),
 ]
 PAPER_STATES = ["S0", "S1", "S2"]          # states with a latch in both networks
+SPACED_GAP = 5                             # steps: longest transition of the hand-made networks
 
 
 def load_paper(prefix, path):
@@ -99,12 +107,12 @@ def best_latency(states, events, after, duration, names):
 
 
 def spaced_mask(events):
-    """Events at least MIN_EVENT_GAP steps from the previous and the next one."""
+    """Events at least SPACED_GAP steps from the previous and the next one."""
     steps = [e for e, _ in events]
     out = []
     for i, e in enumerate(steps):
-        prev_ok = i == 0 or e - steps[i - 1] >= MIN_EVENT_GAP
-        next_ok = i == len(steps) - 1 or steps[i + 1] - e >= MIN_EVENT_GAP
+        prev_ok = i == 0 or e - steps[i - 1] >= SPACED_GAP
+        next_ok = i == len(steps) - 1 or steps[i + 1] - e >= SPACED_GAP
         out.append(prev_ok and next_ok)
     return out
 
@@ -185,21 +193,22 @@ def main():
             pL, pa, pper = best_latency(paper_states, events, after, duration, PAPER_STATES)
             aL, aa, aper = best_latency(app_states, events, after, duration, PAPER_STATES)
             mask = spaced_mask(events)
+            transitions = analyse(spec, net, spikes, events, trains, duration)["metrics"]["state_agreement"]
             same = [x == y if x is not None and y is not None else None for x, y in zip(pper, aper)]
             row = dict(experiment=prefix, run=run, events=len(events), spaced=sum(mask),
                        paper_latency=pL, paper=frac(pper)[0], paper_spaced=frac(pper, mask)[0],
-                       app_latency=aL, app=frac(aper)[0], app_spaced=frac(aper, mask)[0],
+                       app_latency=aL, app=frac(aper)[0], app_spaced=frac(aper, mask)[0], app_transitions=transitions,
                        same=frac(same)[0])
             if paper_det is not None:            # pattern detector: count of detections
                 t_det = [t for t in ref["fired"] for t in t if t == "t4"]
-                det_sid = next(x["id"] for x in spec["states"] if x["name"] == "Detected")
-                app_det = sum(1 for t in sorted(_state_spikes(net, spikes, det_sid))
-                              if t - 1 not in set(_state_spikes(net, spikes, det_sid)))
+                app_det = sum(len(spikes.get(n, [])) for tid, _, n in net.terms if tid == "t4")
                 row.update(det_expected=len(t_det), det_paper=len(paper_det), det_app=app_det)
             rows.append(row)
             pct = lambda x: "—" if x is None else f"{100 * x:.0f} %"
             print(f"{run:32s} events {len(events):3d}  paper {pct(row['paper'])} (L={pL})  "
-                  f"app {pct(row['app'])} (L={aL})  [{time.time() - t0:.0f} s]", flush=True)
+                  f"app {pct(row['app'])} (L={aL}), transitions {pct(transitions)}"
+                  + (f"  detections {row['det_expected']}/{row['det_paper']}/{row['det_app']}" if paper_det is not None else "")
+                  + f"  [{time.time() - t0:.0f} s]", flush=True)
             plot(os.path.join(OUT, run + ".png"),
                  f"{run}: {desc}",
                  trains,
