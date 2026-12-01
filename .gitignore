@@ -5,6 +5,7 @@ __pycache__/
 /.venv/
 /fsm_snn_app/_site/
 /fsm_validation/new/
+/pattern_detection/new/
 
 # revised manuscript (under review): kept local
 docs/manuscript_revised.pdf

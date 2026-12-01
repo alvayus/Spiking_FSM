@@ -7,6 +7,7 @@ This repository has the code for implementing finite state machines (FSMs) as sp
 | [`test_cases/`](test_cases) | PyNN/SpiNNaker experiments of the test cases of the paper (formerly `experiments/`): the simple FSM, the complex-case pattern detector, maximum-frequency tests and plots. |
 | [`fsm_snn_app/`](fsm_snn_app) | **Spiking FSM builder**: a web application to design an FSM visually, generate its spiking network automatically and simulate it. |
 | [`fsm_validation/`](fsm_validation) | Validation of the application with 500 random FSMs in both implementations (1000 networks), in the ideal simulator and on SpiNNaker: script, networks and results. |
+| [`pattern_detection/`](pattern_detection) | Detection performance of the pattern detector (true and false positives and false negatives), in both implementations, in the ideal simulator and on SpiNNaker: script and results. |
 | [`fsm_resources/`](fsm_resources) | Calculation of the neurons and synapses of the generated networks from the specification of the FSM, without building the network, and equations of the paper. |
 | [`docs/`](docs) | [How the network of any machine is built](docs/network_generation.pdf) and figures of the application. |
 
@@ -189,6 +190,13 @@ In addition, [`fsm_validation/`](fsm_validation) validates the generated network
 ```bash
 cd fsm_validation
 python random_fsms.py run new/ideal.jsonl --ideal
+```
+
+[`pattern_detection/`](pattern_detection) measures the detection performance of the pattern detector in both implementations, in the Ideal simulator and on SpiNNaker, with the 192 possible target patterns and the 776 possible near-miss distractors (sequences that break exactly one condition of the pattern), separated from each other, and with the 3375 possible sequences of three input symbols, overlapping. In all cases, all the target patterns are detected, with no false positives. The tests can also be repeated with a script, with or without SpiNNaker (see the [README of the folder](pattern_detection/README.md)):
+
+```bash
+cd pattern_detection
+python pattern_detection.py run new/ideal --ideal
 ```
 
 ### Known limitations

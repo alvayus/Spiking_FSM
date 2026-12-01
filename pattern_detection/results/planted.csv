@@ -1,0 +1,969 @@
+number,type,event_1,event_2,event_3,detected_pipelined_ideal,detected_pipelined_spinnaker,detected_parallel_ideal,detected_parallel_spinnaker
+1,no C in the third event,ABD,ACD,AB,0,0,0,0
+2,B in the second event,AB,ABD,BC,0,0,0,0
+3,no B in the third event,AB,ACD,ACD,0,0,0,0
+4,no C in the third event,ABCD,C,BD,0,0,0,0
+5,no B in the third event,A,C,CD,0,0,0,0
+6,no B in the third event,AC,AC,AC,0,0,0,0
+7,no C in the third event,AB,AC,ABD,0,0,0,0
+8,no B in the third event,AB,ACD,AC,0,0,0,0
+9,no B in the third event,ACD,C,C,0,0,0,0
+10,no B in the third event,A,ACD,ACD,0,0,0,0
+11,no B in the third event,ABC,AD,AC,0,0,0,0
+12,no A in the first event,BCD,C,BC,0,0,0,0
+13,no B in the third event,ABC,CD,AC,0,0,0,0
+14,no A in the first event,C,D,ABCD,0,0,0,0
+15,no B in the third event,A,CD,ACD,0,0,0,0
+16,target,AD,AD,ABCD,1,1,1,1
+17,B in the second event,ABC,ABCD,ABC,0,0,0,0
+18,no B in the third event,ACD,AC,ACD,0,0,0,0
+19,no B in the third event,AC,C,C,0,0,0,0
+20,no B in the third event,A,ACD,C,0,0,0,0
+21,no A in the first event,B,D,ABCD,0,0,0,0
+22,target,AB,C,ABC,1,1,1,1
+23,target,ACD,C,ABCD,1,1,1,1
+24,target,ABC,AC,BC,1,1,1,1
+25,B in the second event,ABD,ABC,BC,0,0,0,0
+26,B in the second event,A,ABCD,BCD,0,0,0,0
+27,target,A,AD,BC,1,1,1,1
+28,target,AB,AC,ABCD,1,1,1,1
+29,no B in the third event,AB,D,CD,0,0,0,0
+30,target,AD,CD,ABCD,1,1,1,1
+31,no B in the third event,ABC,ACD,CD,0,0,0,0
+32,no C or D in the second event,ACD,A,ABCD,0,0,0,0
+33,target,AD,AD,BC,1,1,1,1
+34,no A in the first event,B,AD,BCD,0,0,0,0
+35,B in the second event,ABC,BCD,ABC,0,0,0,0
+36,no C in the third event,AB,D,BD,0,0,0,0
+37,B in the second event,ABC,ABD,BC,0,0,0,0
+38,no A in the first event,BD,D,BCD,0,0,0,0
+39,B in the second event,ACD,ABC,ABCD,0,0,0,0
+40,no C in the third event,ABCD,CD,ABD,0,0,0,0
+41,target,AD,ACD,BCD,1,1,1,1
+42,target,ABCD,AD,BCD,1,1,1,1
+43,no C in the third event,ACD,D,AB,0,0,0,0
+44,no B in the third event,AD,D,CD,0,0,0,0
+45,no C in the third event,AD,C,ABD,0,0,0,0
+46,no C in the third event,AD,AD,AB,0,0,0,0
+47,target,ABD,D,ABC,1,1,1,1
+48,target,ABCD,AD,BC,1,1,1,1
+49,target,ABD,AD,BC,1,1,1,1
+50,no B in the third event,ACD,AD,AC,0,0,0,0
+51,target,ACD,D,BCD,1,1,1,1
+52,no B in the third event,AC,D,ACD,0,0,0,0
+53,no A in the first event,BD,ACD,BCD,0,0,0,0
+54,no C in the third event,AC,AC,ABD,0,0,0,0
+55,no A in the first event,BD,ACD,BC,0,0,0,0
+56,no A in the first event,BCD,AD,ABCD,0,0,0,0
+57,no A in the first event,D,CD,BC,0,0,0,0
+58,no B in the third event,A,AD,C,0,0,0,0
+59,no C in the third event,AB,ACD,ABD,0,0,0,0
+60,no A in the first event,D,AD,BC,0,0,0,0
+61,no A in the first event,BC,AC,BCD,0,0,0,0
+62,no B in the third event,AB,C,AC,0,0,0,0
+63,target,AB,AD,BCD,1,1,1,1
+64,B in the second event,ACD,BD,BCD,0,0,0,0
+65,no C in the third event,AD,C,B,0,0,0,0
+66,no B in the third event,ABCD,AD,ACD,0,0,0,0
+67,target,ABC,ACD,ABC,1,1,1,1
+68,B in the second event,AC,BD,BC,0,0,0,0
+69,no C in the third event,AB,AC,BD,0,0,0,0
+70,no C in the third event,AC,CD,AB,0,0,0,0
+71,no A in the first event,C,CD,ABCD,0,0,0,0
+72,target,AD,C,ABCD,1,1,1,1
+73,B in the second event,AB,ABC,ABCD,0,0,0,0
+74,no A in the first event,CD,AC,ABCD,0,0,0,0
+75,B in the second event,ABCD,BD,BCD,0,0,0,0
+76,no C in the third event,AD,ACD,AB,0,0,0,0
+77,B in the second event,A,ABD,BCD,0,0,0,0
+78,B in the second event,ABCD,BCD,ABCD,0,0,0,0
+79,no A in the first event,BC,CD,BC,0,0,0,0
+80,B in the second event,AC,BD,ABC,0,0,0,0
+81,no C in the third event,AB,CD,ABD,0,0,0,0
+82,target,ABD,ACD,BCD,1,1,1,1
+83,no B in the third event,ABCD,CD,CD,0,0,0,0
+84,no C or D in the second event,AC,A,ABCD,0,0,0,0
+85,no A in the first event,B,CD,BC,0,0,0,0
+86,no B in the third event,AB,D,C,0,0,0,0
+87,target,A,ACD,BCD,1,1,1,1
+88,B in the second event,AD,ABC,ABCD,0,0,0,0
+89,B in the second event,ABCD,ABC,BC,0,0,0,0
+90,no C in the third event,AC,AD,B,0,0,0,0
+91,no B in the third event,ABD,ACD,C,0,0,0,0
+92,no B in the third event,A,AC,AC,0,0,0,0
+93,no C in the third event,A,D,ABD,0,0,0,0
+94,no C in the third event,ACD,AD,BD,0,0,0,0
+95,no B in the third event,AD,AD,AC,0,0,0,0
+96,no C in the third event,ABD,C,B,0,0,0,0
+97,no A in the first event,D,AD,ABCD,0,0,0,0
+98,no C in the third event,AD,AC,AB,0,0,0,0
+99,no C in the third event,AD,D,BD,0,0,0,0
+100,no B in the third event,ACD,AD,C,0,0,0,0
+101,no B in the third event,AB,D,ACD,0,0,0,0
+102,no C in the third event,AD,CD,B,0,0,0,0
+103,no A in the first event,BCD,ACD,ABC,0,0,0,0
+104,target,AC,D,BCD,1,1,1,1
+105,B in the second event,AD,BCD,ABC,0,0,0,0
+106,target,AD,CD,BC,1,1,1,1
+107,target,AC,C,ABCD,1,1,1,1
+108,target,ABC,C,BC,1,1,1,1
+109,no C in the third event,ACD,AD,B,0,0,0,0
+110,B in the second event,ACD,ABC,BCD,0,0,0,0
+111,B in the second event,AB,ABC,BC,0,0,0,0
+112,no A in the first event,BCD,AD,ABC,0,0,0,0
+113,no C in the third event,A,ACD,BD,0,0,0,0
+114,target,AD,AD,BCD,1,1,1,1
+115,target,ABCD,AC,ABC,1,1,1,1
+116,no B in the third event,AD,D,AC,0,0,0,0
+117,no B in the third event,AC,CD,CD,0,0,0,0
+118,no B in the third event,AD,ACD,ACD,0,0,0,0
+119,no A in the first event,BD,AC,ABCD,0,0,0,0
+120,no C in the third event,AB,AC,AB,0,0,0,0
+121,B in the second event,AC,ABD,ABC,0,0,0,0
+122,target,ABCD,AC,ABCD,1,1,1,1
+123,no B in the third event,ABD,ACD,AC,0,0,0,0
+124,no C in the third event,ACD,AC,BD,0,0,0,0
+125,no B in the third event,ABD,ACD,CD,0,0,0,0
+126,no B in the third event,AC,CD,ACD,0,0,0,0
+127,no A in the first event,BC,D,ABCD,0,0,0,0
+128,no B in the third event,ACD,CD,CD,0,0,0,0
+129,no A in the first event,CD,ACD,ABC,0,0,0,0
+130,target,AC,D,ABC,1,1,1,1
+131,no A in the first event,BD,C,ABC,0,0,0,0
+132,no B in the third event,AC,ACD,C,0,0,0,0
+133,no B in the third event,AC,D,C,0,0,0,0
+134,no A in the first event,BD,D,ABC,0,0,0,0
+135,no C in the third event,AC,C,AB,0,0,0,0
+136,target,ABCD,AD,ABC,1,1,1,1
+137,no B in the third event,ACD,D,AC,0,0,0,0
+138,no C in the third event,AD,AD,ABD,0,0,0,0
+139,no A in the first event,BC,AD,ABCD,0,0,0,0
+140,B in the second event,A,BC,BC,0,0,0,0
+141,no C in the third event,ABCD,CD,AB,0,0,0,0
+142,no A in the first event,C,CD,ABC,0,0,0,0
+143,no C in the third event,ACD,ACD,BD,0,0,0,0
+144,no A in the first event,BD,CD,BC,0,0,0,0
+145,no C in the third event,ABCD,D,B,0,0,0,0
+146,no B in the third event,AC,AC,ACD,0,0,0,0
+147,no C in the third event,A,AD,ABD,0,0,0,0
+148,no C in the third event,AB,C,AB,0,0,0,0
+149,B in the second event,AD,ABD,ABC,0,0,0,0
+150,target,AC,CD,BCD,1,1,1,1
+151,no C in the third event,AB,AD,AB,0,0,0,0
+152,no C in the third event,ACD,AC,AB,0,0,0,0
+153,no C in the third event,AC,AD,AB,0,0,0,0
+154,target,AD,CD,BCD,1,1,1,1
+155,no B in the third event,A,C,ACD,0,0,0,0
+156,target,ABD,ACD,ABCD,1,1,1,1
+157,no C in the third event,ACD,D,ABD,0,0,0,0
+158,B in the second event,ACD,ABC,ABC,0,0,0,0
+159,B in the second event,ABCD,ABC,BCD,0,0,0,0
+160,no A in the first event,B,AC,ABC,0,0,0,0
+161,no B in the third event,AB,AC,AC,0,0,0,0
+162,no C in the third event,ABD,CD,AB,0,0,0,0
+163,B in the second event,ABD,ABD,BC,0,0,0,0
+164,no A in the first event,BC,ACD,BC,0,0,0,0
+165,no B in the third event,AB,AC,CD,0,0,0,0
+166,no C in the third event,A,D,B,0,0,0,0
+167,no A in the first event,BCD,C,ABC,0,0,0,0
+168,B in the second event,ACD,BD,ABC,0,0,0,0
+169,no C in the third event,ABD,CD,B,0,0,0,0
+170,B in the second event,ABC,ABC,BCD,0,0,0,0
+171,target,ABCD,ACD,ABC,1,1,1,1
+172,target,AB,CD,ABC,1,1,1,1
+173,target,ABCD,AD,ABCD,1,1,1,1
+174,B in the second event,ABC,BCD,BCD,0,0,0,0
+175,B in the second event,AC,ABCD,ABC,0,0,0,0
+176,no C in the third event,AB,D,B,0,0,0,0
+177,no C in the third event,ACD,AD,ABD,0,0,0,0
+178,B in the second event,AB,BC,ABCD,0,0,0,0
+179,target,AC,ACD,ABC,1,1,1,1
+180,no A in the first event,CD,D,BCD,0,0,0,0
+181,no B in the third event,ABCD,CD,ACD,0,0,0,0
+182,no B in the third event,ACD,D,CD,0,0,0,0
+183,target,ACD,AC,BC,1,1,1,1
+184,no C in the third event,ABC,AC,AB,0,0,0,0
+185,no B in the third event,ABCD,D,C,0,0,0,0
+186,no B in the third event,AB,AD,AC,0,0,0,0
+187,B in the second event,ABC,BCD,BC,0,0,0,0
+188,target,ACD,AD,BCD,1,1,1,1
+189,target,AC,CD,ABC,1,1,1,1
+190,no A in the first event,BCD,CD,ABCD,0,0,0,0
+191,no C in the third event,A,C,AB,0,0,0,0
+192,target,ABC,D,ABC,1,1,1,1
+193,no B in the third event,AC,CD,AC,0,0,0,0
+194,B in the second event,ABCD,ABCD,ABCD,0,0,0,0
+195,no C in the third event,ABCD,ACD,ABD,0,0,0,0
+196,B in the second event,AC,BCD,BCD,0,0,0,0
+197,target,ACD,AD,ABC,1,1,1,1
+198,B in the second event,AC,ABCD,BC,0,0,0,0
+199,no B in the third event,AC,AC,C,0,0,0,0
+200,B in the second event,AC,ABCD,ABCD,0,0,0,0
+201,no A in the first event,D,AD,ABC,0,0,0,0
+202,no B in the third event,ABCD,AC,CD,0,0,0,0
+203,no C or D in the second event,AC,A,ABC,0,0,0,0
+204,no B in the third event,ABD,AD,CD,0,0,0,0
+205,target,A,CD,ABC,1,1,1,1
+206,B in the second event,ACD,ABCD,BCD,0,0,0,0
+207,no B in the third event,AB,D,AC,0,0,0,0
+208,no B in the third event,ABCD,AD,C,0,0,0,0
+209,target,ABD,AC,BC,1,1,1,1
+210,no B in the third event,AD,AD,CD,0,0,0,0
+211,no B in the third event,AB,AD,CD,0,0,0,0
+212,no B in the third event,ACD,ACD,CD,0,0,0,0
+213,no C in the third event,AC,D,AB,0,0,0,0
+214,no C in the third event,ABCD,AD,B,0,0,0,0
+215,no C in the third event,ACD,CD,B,0,0,0,0
+216,no A in the first event,B,AD,ABCD,0,0,0,0
+217,no B in the third event,AD,AD,ACD,0,0,0,0
+218,no B in the third event,ABD,C,ACD,0,0,0,0
+219,no A in the first event,BD,AD,ABCD,0,0,0,0
+220,B in the second event,ABCD,BD,ABC,0,0,0,0
+221,B in the second event,ABD,BCD,ABCD,0,0,0,0
+222,no A in the first event,BCD,AD,BCD,0,0,0,0
+223,no A in the first event,B,ACD,ABC,0,0,0,0
+224,no C in the third event,AC,D,BD,0,0,0,0
+225,no B in the third event,AC,AD,C,0,0,0,0
+226,target,A,AD,ABCD,1,1,1,1
+227,B in the second event,ABC,BC,BCD,0,0,0,0
+228,no C in the third event,A,AC,AB,0,0,0,0
+229,no C in the third event,ABD,AC,BD,0,0,0,0
+230,B in the second event,AB,BD,BCD,0,0,0,0
+231,B in the second event,ACD,BCD,BC,0,0,0,0
+232,B in the second event,AB,BCD,BCD,0,0,0,0
+233,target,AD,C,BC,1,1,1,1
+234,B in the second event,ABC,ABCD,BC,0,0,0,0
+235,no C in the third event,AB,C,BD,0,0,0,0
+236,no B in the third event,AD,C,CD,0,0,0,0
+237,target,AD,CD,ABC,1,1,1,1
+238,no B in the third event,AB,CD,ACD,0,0,0,0
+239,no C in the third event,ACD,D,BD,0,0,0,0
+240,B in the second event,AB,ABD,ABCD,0,0,0,0
+241,no B in the third event,ABD,AC,C,0,0,0,0
+242,B in the second event,ACD,ABD,ABCD,0,0,0,0
+243,B in the second event,AD,ABCD,BC,0,0,0,0
+244,B in the second event,ABCD,BD,ABCD,0,0,0,0
+245,no A in the first event,BCD,D,BC,0,0,0,0
+246,no B in the third event,ABC,AC,ACD,0,0,0,0
+247,no C or D in the second event,A,A,ABCD,0,0,0,0
+248,B in the second event,AD,ABC,BCD,0,0,0,0
+249,no B in the third event,ABCD,C,ACD,0,0,0,0
+250,B in the second event,AD,BC,BC,0,0,0,0
+251,B in the second event,A,ABD,ABC,0,0,0,0
+252,no B in the third event,AD,C,C,0,0,0,0
+253,no C in the third event,AB,D,AB,0,0,0,0
+254,no C in the third event,ABC,C,AB,0,0,0,0
+255,no C in the third event,A,CD,BD,0,0,0,0
+256,no A in the first event,BD,D,ABCD,0,0,0,0
+257,B in the second event,A,ABC,ABCD,0,0,0,0
+258,target,AC,AC,BC,1,1,1,1
+259,target,AD,C,ABC,1,1,1,1
+260,B in the second event,ABCD,ABCD,BC,0,0,0,0
+261,no C in the third event,ABCD,D,AB,0,0,0,0
+262,target,ABD,AC,BCD,1,1,1,1
+263,target,A,AC,ABCD,1,1,1,1
+264,no C in the third event,AD,D,ABD,0,0,0,0
+265,no C in the third event,AB,ACD,B,0,0,0,0
+266,target,AC,ACD,BC,1,1,1,1
+267,B in the second event,ABD,ABD,BCD,0,0,0,0
+268,no A in the first event,BC,C,ABCD,0,0,0,0
+269,no C in the third event,ABCD,C,B,0,0,0,0
+270,no C in the third event,AC,C,BD,0,0,0,0
+271,target,ABCD,ACD,BC,1,1,1,1
+272,no A in the first event,C,D,ABC,0,0,0,0
+273,target,AB,CD,BCD,1,1,1,1
+274,no C in the third event,A,AC,BD,0,0,0,0
+275,no B in the third event,AD,CD,C,0,0,0,0
+276,no B in the third event,ABCD,CD,C,0,0,0,0
+277,B in the second event,AD,ABCD,ABCD,0,0,0,0
+278,no C in the third event,ABCD,C,AB,0,0,0,0
+279,target,A,AC,ABC,1,1,1,1
+280,no B in the third event,AB,CD,C,0,0,0,0
+281,no B in the third event,ABCD,C,CD,0,0,0,0
+282,B in the second event,AC,BC,ABCD,0,0,0,0
+283,B in the second event,AB,ABD,BCD,0,0,0,0
+284,no C in the third event,ABCD,AD,ABD,0,0,0,0
+285,no C or D in the second event,AC,A,BC,0,0,0,0
+286,target,ABCD,CD,BC,1,1,1,1
+287,B in the second event,AD,BC,ABCD,0,0,0,0
+288,B in the second event,ACD,BD,BC,0,0,0,0
+289,B in the second event,AB,BD,ABCD,0,0,0,0
+290,no C in the third event,ABCD,AD,AB,0,0,0,0
+291,target,ABC,C,ABCD,1,1,1,1
+292,no B in the third event,ABCD,D,AC,0,0,0,0
+293,no B in the third event,ACD,C,AC,0,0,0,0
+294,target,AC,AD,BCD,1,1,1,1
+295,target,A,C,ABCD,1,1,1,1
+296,target,AC,AD,BC,1,1,1,1
+297,target,ABD,ACD,ABC,1,1,1,1
+298,no B in the third event,AD,ACD,AC,0,0,0,0
+299,target,ACD,ACD,ABC,1,1,1,1
+300,no C in the third event,AC,AC,AB,0,0,0,0
+301,B in the second event,AB,ABCD,BC,0,0,0,0
+302,no B in the third event,AD,C,AC,0,0,0,0
+303,B in the second event,AC,BD,BCD,0,0,0,0
+304,no C in the third event,ABCD,ACD,BD,0,0,0,0
+305,B in the second event,ABD,ABD,ABC,0,0,0,0
+306,no B in the third event,ABD,CD,CD,0,0,0,0
+307,no C in the third event,ABCD,C,ABD,0,0,0,0
+308,no A in the first event,C,ACD,ABC,0,0,0,0
+309,no B in the third event,ACD,ACD,C,0,0,0,0
+310,target,AD,D,BC,1,1,1,1
+311,no A in the first event,CD,C,ABCD,0,0,0,0
+312,no C or D in the second event,ACD,A,ABC,0,0,0,0
+313,B in the second event,ACD,BC,BC,0,0,0,0
+314,no A in the first event,BCD,CD,ABC,0,0,0,0
+315,B in the second event,AB,ABCD,BCD,0,0,0,0
+316,no C in the third event,ABD,ACD,ABD,0,0,0,0
+317,B in the second event,ACD,BC,ABC,0,0,0,0
+318,B in the second event,ACD,ABD,ABC,0,0,0,0
+319,no C in the third event,ABC,AD,ABD,0,0,0,0
+320,no B in the third event,ABC,AD,C,0,0,0,0
+321,target,A,C,ABC,1,1,1,1
+322,no C in the third event,AD,D,AB,0,0,0,0
+323,B in the second event,ABC,ABD,ABC,0,0,0,0
+324,no C in the third event,AC,AC,B,0,0,0,0
+325,target,ABC,C,BCD,1,1,1,1
+326,B in the second event,A,ABC,ABC,0,0,0,0
+327,no B in the third event,ACD,CD,C,0,0,0,0
+328,B in the second event,AD,ABC,ABC,0,0,0,0
+329,no B in the third event,A,AD,CD,0,0,0,0
+330,no C or D in the second event,A,A,BCD,0,0,0,0
+331,B in the second event,ABCD,ABCD,ABC,0,0,0,0
+332,no A in the first event,C,C,ABCD,0,0,0,0
+333,no A in the first event,B,C,BCD,0,0,0,0
+334,no C in the third event,ABC,CD,ABD,0,0,0,0
+335,no A in the first event,BC,AD,BCD,0,0,0,0
+336,target,ACD,CD,ABC,1,1,1,1
+337,target,ABCD,C,BCD,1,1,1,1
+338,no A in the first event,BD,CD,ABCD,0,0,0,0
+339,no B in the third event,ABD,AD,ACD,0,0,0,0
+340,B in the second event,ABD,ABCD,BCD,0,0,0,0
+341,no B in the third event,ACD,CD,AC,0,0,0,0
+342,target,ABCD,CD,BCD,1,1,1,1
+343,no A in the first event,B,AC,ABCD,0,0,0,0
+344,no A in the first event,CD,AD,ABC,0,0,0,0
+345,no B in the third event,A,D,C,0,0,0,0
+346,target,AD,D,ABCD,1,1,1,1
+347,no A in the first event,CD,C,ABC,0,0,0,0
+348,target,AC,C,BC,1,1,1,1
+349,no C or D in the second event,ABCD,A,ABC,0,0,0,0
+350,target,ACD,AC,ABCD,1,1,1,1
+351,no C or D in the second event,ABCD,A,BCD,0,0,0,0
+352,no C in the third event,ABD,C,BD,0,0,0,0
+353,target,ACD,ACD,BC,1,1,1,1
+354,no B in the third event,ABCD,AC,C,0,0,0,0
+355,no C in the third event,A,ACD,B,0,0,0,0
+356,no C in the third event,ABCD,AD,BD,0,0,0,0
+357,no B in the third event,AB,CD,AC,0,0,0,0
+358,target,ACD,D,ABCD,1,1,1,1
+359,B in the second event,ABD,BD,ABCD,0,0,0,0
+360,no C in the third event,AC,ACD,AB,0,0,0,0
+361,no A in the first event,BCD,D,ABC,0,0,0,0
+362,no B in the third event,ABCD,D,CD,0,0,0,0
+363,target,ABC,AC,ABCD,1,1,1,1
+364,target,AC,CD,ABCD,1,1,1,1
+365,no C in the third event,ABCD,AC,B,0,0,0,0
+366,no C in the third event,ABCD,CD,B,0,0,0,0
+367,B in the second event,ABC,ABCD,ABCD,0,0,0,0
+368,target,ABD,C,BC,1,1,1,1
+369,B in the second event,ABCD,ABD,ABC,0,0,0,0
+370,target,ABCD,C,ABCD,1,1,1,1
+371,no C in the third event,AB,AD,ABD,0,0,0,0
+372,target,ABC,ACD,ABCD,1,1,1,1
+373,no C in the third event,AC,AD,ABD,0,0,0,0
+374,no C in the third event,A,AC,ABD,0,0,0,0
+375,no A in the first event,CD,D,ABC,0,0,0,0
+376,no B in the third event,AD,CD,AC,0,0,0,0
+377,B in the second event,ABD,BD,ABC,0,0,0,0
+378,no C in the third event,AD,AD,B,0,0,0,0
+379,no A in the first event,BC,C,ABC,0,0,0,0
+380,no C in the third event,ABCD,ACD,B,0,0,0,0
+381,B in the second event,AC,BC,ABC,0,0,0,0
+382,no C in the third event,ABD,D,BD,0,0,0,0
+383,no B in the third event,AC,ACD,ACD,0,0,0,0
+384,no A in the first event,B,C,ABC,0,0,0,0
+385,no C or D in the second event,AB,A,ABCD,0,0,0,0
+386,target,ACD,CD,BCD,1,1,1,1
+387,no A in the first event,B,AC,BCD,0,0,0,0
+388,no C in the third event,AD,ACD,ABD,0,0,0,0
+389,no A in the first event,D,AC,ABC,0,0,0,0
+390,no C in the third event,ABCD,AC,ABD,0,0,0,0
+391,target,ABD,C,ABCD,1,1,1,1
+392,no B in the third event,AC,C,AC,0,0,0,0
+393,target,ACD,D,BC,1,1,1,1
+394,target,AC,CD,BC,1,1,1,1
+395,no B in the third event,AB,AD,ACD,0,0,0,0
+396,no C in the third event,AC,CD,B,0,0,0,0
+397,no B in the third event,ABD,AD,AC,0,0,0,0
+398,B in the second event,A,BC,BCD,0,0,0,0
+399,no C in the third event,AD,AD,BD,0,0,0,0
+400,no A in the first event,CD,AD,BCD,0,0,0,0
+401,target,AB,CD,ABCD,1,1,1,1
+402,no B in the third event,ABCD,D,ACD,0,0,0,0
+403,B in the second event,A,ABCD,ABC,0,0,0,0
+404,no B in the third event,AC,C,CD,0,0,0,0
+405,target,ABD,ACD,BC,1,1,1,1
+406,target,ABD,AD,BCD,1,1,1,1
+407,no A in the first event,CD,ACD,BCD,0,0,0,0
+408,no B in the third event,A,C,AC,0,0,0,0
+409,no C in the third event,A,D,AB,0,0,0,0
+410,no C in the third event,ACD,AC,B,0,0,0,0
+411,B in the second event,ACD,ABD,BC,0,0,0,0
+412,target,ABD,C,ABC,1,1,1,1
+413,no B in the third event,AB,C,C,0,0,0,0
+414,no C in the third event,ABD,AC,B,0,0,0,0
+415,target,A,ACD,ABCD,1,1,1,1
+416,B in the second event,AC,ABC,BC,0,0,0,0
+417,target,AB,ACD,BC,1,1,1,1
+418,no B in the third event,ABD,AD,C,0,0,0,0
+419,no A in the first event,D,C,BC,0,0,0,0
+420,no B in the third event,ABD,D,ACD,0,0,0,0
+421,no C in the third event,AD,D,B,0,0,0,0
+422,no C in the third event,ABD,CD,ABD,0,0,0,0
+423,no A in the first event,D,AC,BC,0,0,0,0
+424,no A in the first event,BCD,AC,ABCD,0,0,0,0
+425,B in the second event,ACD,ABD,BCD,0,0,0,0
+426,B in the second event,ABD,BCD,BCD,0,0,0,0
+427,target,ABC,AC,BCD,1,1,1,1
+428,no B in the third event,A,D,ACD,0,0,0,0
+429,B in the second event,ABC,BD,BCD,0,0,0,0
+430,target,ABD,D,BC,1,1,1,1
+431,B in the second event,A,BD,BC,0,0,0,0
+432,target,ABCD,AC,BCD,1,1,1,1
+433,no C in the third event,ACD,ACD,B,0,0,0,0
+434,no A in the first event,BCD,CD,BC,0,0,0,0
+435,no B in the third event,A,D,CD,0,0,0,0
+436,no C in the third event,ABD,D,B,0,0,0,0
+437,no B in the third event,AC,AD,CD,0,0,0,0
+438,no C in the third event,ACD,ACD,ABD,0,0,0,0
+439,no C in the third event,ACD,C,AB,0,0,0,0
+440,no A in the first event,BD,AD,ABC,0,0,0,0
+441,no A in the first event,BD,AD,BCD,0,0,0,0
+442,no B in the third event,A,C,C,0,0,0,0
+443,no B in the third event,ABD,D,C,0,0,0,0
+444,B in the second event,ABC,BD,ABC,0,0,0,0
+445,target,ABC,C,ABC,1,1,1,1
+446,B in the second event,ABCD,BC,BCD,0,0,0,0
+447,no B in the third event,A,AC,CD,0,0,0,0
+448,no A in the first event,B,AD,ABC,0,0,0,0
+449,no A in the first event,CD,CD,BCD,0,0,0,0
+450,target,AC,AC,ABCD,1,1,1,1
+451,no C in the third event,A,AD,AB,0,0,0,0
+452,target,ABC,AD,BCD,1,1,1,1
+453,no B in the third event,ABD,AC,ACD,0,0,0,0
+454,no C in the third event,ABCD,D,ABD,0,0,0,0
+455,B in the second event,AC,BC,BC,0,0,0,0
+456,target,A,C,BC,1,1,1,1
+457,no A in the first event,C,AD,ABC,0,0,0,0
+458,no B in the third event,A,AC,ACD,0,0,0,0
+459,target,ACD,ACD,BCD,1,1,1,1
+460,no B in the third event,ACD,ACD,ACD,0,0,0,0
+461,no C in the third event,ABD,AD,AB,0,0,0,0
+462,no B in the third event,AD,AC,ACD,0,0,0,0
+463,no B in the third event,ABD,AC,AC,0,0,0,0
+464,B in the second event,ABC,ABC,ABC,0,0,0,0
+465,no C in the third event,A,AD,BD,0,0,0,0
+466,no A in the first event,D,CD,ABCD,0,0,0,0
+467,no C in the third event,ABC,ACD,BD,0,0,0,0
+468,no B in the third event,ABC,C,AC,0,0,0,0
+469,target,AC,D,BC,1,1,1,1
+470,target,AB,ACD,ABCD,1,1,1,1
+471,no A in the first event,BCD,AD,BC,0,0,0,0
+472,no C or D in the second event,AC,A,BCD,0,0,0,0
+473,B in the second event,A,ABD,BC,0,0,0,0
+474,B in the second event,ABCD,BCD,BC,0,0,0,0
+475,target,ACD,CD,ABCD,1,1,1,1
+476,no A in the first event,BC,AC,BC,0,0,0,0
+477,B in the second event,AC,ABC,BCD,0,0,0,0
+478,B in the second event,AD,BCD,BCD,0,0,0,0
+479,B in the second event,ABCD,ABD,BC,0,0,0,0
+480,target,ABC,CD,BCD,1,1,1,1
+481,target,AD,AD,ABC,1,1,1,1
+482,B in the second event,ABCD,BCD,ABC,0,0,0,0
+483,target,AD,C,BCD,1,1,1,1
+484,no A in the first event,C,AD,BCD,0,0,0,0
+485,B in the second event,ABCD,ABD,BCD,0,0,0,0
+486,target,AD,D,BCD,1,1,1,1
+487,B in the second event,ABD,BD,BCD,0,0,0,0
+488,target,A,D,BC,1,1,1,1
+489,no A in the first event,C,AD,ABCD,0,0,0,0
+490,no A in the first event,C,AC,ABCD,0,0,0,0
+491,no B in the third event,ABC,AC,AC,0,0,0,0
+492,no C or D in the second event,ACD,A,BC,0,0,0,0
+493,B in the second event,AD,ABD,BC,0,0,0,0
+494,no A in the first event,B,CD,ABC,0,0,0,0
+495,target,ACD,C,BCD,1,1,1,1
+496,B in the second event,AD,ABCD,BCD,0,0,0,0
+497,B in the second event,A,BD,ABC,0,0,0,0
+498,target,A,AC,BC,1,1,1,1
+499,B in the second event,ABD,ABC,ABCD,0,0,0,0
+500,target,AB,ACD,BCD,1,1,1,1
+501,no A in the first event,D,C,ABCD,0,0,0,0
+502,B in the second event,ABD,ABC,ABC,0,0,0,0
+503,B in the second event,AB,BCD,BC,0,0,0,0
+504,no A in the first event,D,ACD,ABC,0,0,0,0
+505,no C in the third event,AB,D,ABD,0,0,0,0
+506,no C in the third event,A,C,BD,0,0,0,0
+507,no C in the third event,AC,ACD,ABD,0,0,0,0
+508,no B in the third event,ABD,D,AC,0,0,0,0
+509,no C in the third event,AB,CD,AB,0,0,0,0
+510,no B in the third event,ACD,D,ACD,0,0,0,0
+511,no C or D in the second event,AB,A,ABC,0,0,0,0
+512,no C in the third event,ABC,AD,BD,0,0,0,0
+513,no A in the first event,CD,AD,BC,0,0,0,0
+514,B in the second event,A,BCD,BCD,0,0,0,0
+515,no B in the third event,ACD,AC,C,0,0,0,0
+516,B in the second event,AC,BCD,ABC,0,0,0,0
+517,no C in the third event,AB,AC,B,0,0,0,0
+518,no A in the first event,BCD,ACD,BC,0,0,0,0
+519,B in the second event,AC,ABC,ABCD,0,0,0,0
+520,no B in the third event,AD,AD,C,0,0,0,0
+521,no B in the third event,AD,CD,ACD,0,0,0,0
+522,no C in the third event,ABD,CD,BD,0,0,0,0
+523,B in the second event,AB,BD,ABC,0,0,0,0
+524,B in the second event,ACD,BCD,BCD,0,0,0,0
+525,no A in the first event,BD,C,BCD,0,0,0,0
+526,no C in the third event,ACD,D,B,0,0,0,0
+527,target,ABCD,ACD,ABCD,1,1,1,1
+528,B in the second event,AB,BC,BC,0,0,0,0
+529,no A in the first event,BC,D,BCD,0,0,0,0
+530,no C in the third event,ABD,AD,BD,0,0,0,0
+531,target,AB,ACD,ABC,1,1,1,1
+532,no A in the first event,C,ACD,BCD,0,0,0,0
+533,target,ABCD,ACD,BCD,1,1,1,1
+534,no A in the first event,D,AC,BCD,0,0,0,0
+535,B in the second event,ACD,BC,ABCD,0,0,0,0
+536,target,AC,AC,BCD,1,1,1,1
+537,target,ABC,CD,ABC,1,1,1,1
+538,B in the second event,ABD,BD,BC,0,0,0,0
+539,no B in the third event,AD,CD,CD,0,0,0,0
+540,no A in the first event,BCD,D,ABCD,0,0,0,0
+541,no B in the third event,ABCD,C,C,0,0,0,0
+542,target,AC,AD,ABCD,1,1,1,1
+543,no C in the third event,AD,ACD,B,0,0,0,0
+544,no B in the third event,ACD,D,C,0,0,0,0
+545,no A in the first event,C,C,BC,0,0,0,0
+546,B in the second event,AD,BC,BCD,0,0,0,0
+547,B in the second event,ACD,BD,ABCD,0,0,0,0
+548,no B in the third event,AD,ACD,CD,0,0,0,0
+549,target,AB,AC,ABC,1,1,1,1
+550,no B in the third event,ABC,CD,C,0,0,0,0
+551,no A in the first event,CD,AD,ABCD,0,0,0,0
+552,target,ABCD,D,BC,1,1,1,1
+553,no B in the third event,ABC,D,CD,0,0,0,0
+554,no C or D in the second event,ABD,A,BCD,0,0,0,0
+555,no C or D in the second event,ABC,A,BCD,0,0,0,0
+556,no A in the first event,CD,C,BC,0,0,0,0
+557,no C in the third event,ABC,D,BD,0,0,0,0
+558,B in the second event,ABD,ABCD,ABC,0,0,0,0
+559,no C or D in the second event,ABD,A,ABCD,0,0,0,0
+560,no C or D in the second event,ABCD,A,ABCD,0,0,0,0
+561,no A in the first event,BD,ACD,ABC,0,0,0,0
+562,no B in the third event,ABC,AC,CD,0,0,0,0
+563,no B in the third event,AD,ACD,C,0,0,0,0
+564,no B in the third event,ABCD,AC,ACD,0,0,0,0
+565,no B in the third event,ABC,CD,ACD,0,0,0,0
+566,target,AD,ACD,ABCD,1,1,1,1
+567,no B in the third event,ABCD,ACD,CD,0,0,0,0
+568,no A in the first event,B,C,BC,0,0,0,0
+569,no B in the third event,A,AD,AC,0,0,0,0
+570,target,AC,C,ABC,1,1,1,1
+571,target,ACD,C,BC,1,1,1,1
+572,no C in the third event,ABCD,D,BD,0,0,0,0
+573,B in the second event,A,BD,BCD,0,0,0,0
+574,no A in the first event,B,AC,BC,0,0,0,0
+575,no C in the third event,ABD,C,ABD,0,0,0,0
+576,no C in the third event,ABC,D,ABD,0,0,0,0
+577,no A in the first event,CD,ACD,ABCD,0,0,0,0
+578,no B in the third event,ABD,AC,CD,0,0,0,0
+579,no C in the third event,ABC,CD,AB,0,0,0,0
+580,no C in the third event,ACD,C,BD,0,0,0,0
+581,no B in the third event,ABC,D,ACD,0,0,0,0
+582,no A in the first event,B,ACD,ABCD,0,0,0,0
+583,no A in the first event,BC,AD,BC,0,0,0,0
+584,no A in the first event,C,ACD,BC,0,0,0,0
+585,no C in the third event,AB,C,B,0,0,0,0
+586,no A in the first event,D,D,ABC,0,0,0,0
+587,no C in the third event,ACD,AC,ABD,0,0,0,0
+588,target,AB,C,ABCD,1,1,1,1
+589,B in the second event,AD,ABD,BCD,0,0,0,0
+590,no B in the third event,A,D,AC,0,0,0,0
+591,no A in the first event,CD,C,BCD,0,0,0,0
+592,no A in the first event,CD,CD,BC,0,0,0,0
+593,no A in the first event,BCD,ACD,BCD,0,0,0,0
+594,no C in the third event,ABCD,AC,AB,0,0,0,0
+595,no A in the first event,C,AC,ABC,0,0,0,0
+596,no C in the third event,ABC,CD,BD,0,0,0,0
+597,B in the second event,AD,BD,BCD,0,0,0,0
+598,no A in the first event,CD,AC,ABC,0,0,0,0
+599,B in the second event,ABC,BC,ABC,0,0,0,0
+600,B in the second event,AD,ABCD,ABC,0,0,0,0
+601,target,AC,ACD,BCD,1,1,1,1
+602,B in the second event,ACD,BCD,ABCD,0,0,0,0
+603,B in the second event,ABC,ABD,BCD,0,0,0,0
+604,no B in the third event,ACD,AC,CD,0,0,0,0
+605,no B in the third event,ABC,C,ACD,0,0,0,0
+606,target,ABD,D,ABCD,1,1,1,1
+607,no B in the third event,AC,CD,C,0,0,0,0
+608,B in the second event,ABC,BD,BC,0,0,0,0
+609,B in the second event,ABCD,ABD,ABCD,0,0,0,0
+610,no A in the first event,BD,CD,ABC,0,0,0,0
+611,target,AC,D,ABCD,1,1,1,1
+612,no C in the third event,AB,AD,BD,0,0,0,0
+613,no C in the third event,AB,ACD,BD,0,0,0,0
+614,target,ABC,ACD,BCD,1,1,1,1
+615,target,AB,AD,BC,1,1,1,1
+616,target,ABD,AC,ABCD,1,1,1,1
+617,no C or D in the second event,ABD,A,BC,0,0,0,0
+618,no A in the first event,C,CD,BCD,0,0,0,0
+619,no A in the first event,CD,CD,ABCD,0,0,0,0
+620,no B in the third event,ABCD,AD,CD,0,0,0,0
+621,target,A,C,BCD,1,1,1,1
+622,no C in the third event,A,D,BD,0,0,0,0
+623,no A in the first event,C,AC,BCD,0,0,0,0
+624,no B in the third event,ABCD,AD,AC,0,0,0,0
+625,no B in the third event,ABC,D,C,0,0,0,0
+626,no A in the first event,D,AC,ABCD,0,0,0,0
+627,no A in the first event,BCD,AC,BC,0,0,0,0
+628,no C in the third event,ABD,ACD,B,0,0,0,0
+629,no B in the third event,ABC,CD,CD,0,0,0,0
+630,no C in the third event,ABC,ACD,AB,0,0,0,0
+631,target,ACD,AC,ABC,1,1,1,1
+632,target,ABCD,D,BCD,1,1,1,1
+633,no C in the third event,ABC,CD,B,0,0,0,0
+634,B in the second event,ABD,ABCD,BC,0,0,0,0
+635,target,ACD,AD,BC,1,1,1,1
+636,no A in the first event,C,D,BCD,0,0,0,0
+637,no C or D in the second event,AB,A,BCD,0,0,0,0
+638,no A in the first event,D,AD,BCD,0,0,0,0
+639,no C in the third event,ABD,C,AB,0,0,0,0
+640,no C in the third event,ACD,CD,AB,0,0,0,0
+641,no A in the first event,BC,C,BCD,0,0,0,0
+642,no C in the third event,AD,AC,BD,0,0,0,0
+643,no B in the third event,ABCD,ACD,AC,0,0,0,0
+644,no C in the third event,AC,CD,ABD,0,0,0,0
+645,no C in the third event,ABCD,ACD,AB,0,0,0,0
+646,no B in the third event,AB,C,CD,0,0,0,0
+647,no A in the first event,BC,CD,ABC,0,0,0,0
+648,target,ABD,AC,ABC,1,1,1,1
+649,no B in the third event,AD,D,ACD,0,0,0,0
+650,no A in the first event,B,ACD,BCD,0,0,0,0
+651,no B in the third event,A,ACD,CD,0,0,0,0
+652,no C in the third event,ABD,D,ABD,0,0,0,0
+653,no A in the first event,BCD,AC,ABC,0,0,0,0
+654,no C or D in the second event,A,A,ABC,0,0,0,0
+655,no C or D in the second event,ABCD,A,BC,0,0,0,0
+656,B in the second event,ABC,BCD,ABCD,0,0,0,0
+657,no A in the first event,BC,ACD,BCD,0,0,0,0
+658,no B in the third event,AB,AC,ACD,0,0,0,0
+659,B in the second event,AC,ABC,ABC,0,0,0,0
+660,no B in the third event,AB,AC,C,0,0,0,0
+661,no A in the first event,BC,AC,ABC,0,0,0,0
+662,B in the second event,ACD,ABCD,ABC,0,0,0,0
+663,target,ABD,CD,BCD,1,1,1,1
+664,B in the second event,AB,BC,ABC,0,0,0,0
+665,no C in the third event,ACD,CD,BD,0,0,0,0
+666,no C or D in the second event,AD,A,ABC,0,0,0,0
+667,no C in the third event,AC,ACD,BD,0,0,0,0
+668,no C in the third event,AD,ACD,BD,0,0,0,0
+669,no C in the third event,AC,ACD,B,0,0,0,0
+670,B in the second event,ABC,ABC,ABCD,0,0,0,0
+671,target,AB,D,BCD,1,1,1,1
+672,B in the second event,AB,BCD,ABC,0,0,0,0
+673,no A in the first event,BC,AC,ABCD,0,0,0,0
+674,target,AC,C,BCD,1,1,1,1
+675,no C in the third event,A,AC,B,0,0,0,0
+676,no B in the third event,A,AC,C,0,0,0,0
+677,target,ACD,D,ABC,1,1,1,1
+678,no A in the first event,BD,AC,BC,0,0,0,0
+679,target,ABD,AD,ABCD,1,1,1,1
+680,target,AB,AC,BC,1,1,1,1
+681,no C in the third event,AB,CD,B,0,0,0,0
+682,no B in the third event,ACD,C,CD,0,0,0,0
+683,B in the second event,AB,ABC,ABC,0,0,0,0
+684,target,AB,D,ABCD,1,1,1,1
+685,no B in the third event,ABC,ACD,AC,0,0,0,0
+686,target,ABD,AD,ABC,1,1,1,1
+687,no B in the third event,ABD,C,AC,0,0,0,0
+688,no C in the third event,AC,CD,BD,0,0,0,0
+689,no A in the first event,BD,CD,BCD,0,0,0,0
+690,no B in the third event,ABC,C,CD,0,0,0,0
+691,no C or D in the second event,ABC,A,ABC,0,0,0,0
+692,target,ABCD,CD,ABCD,1,1,1,1
+693,B in the second event,AC,BCD,BC,0,0,0,0
+694,no A in the first event,D,ACD,ABCD,0,0,0,0
+695,no C or D in the second event,AD,A,ABCD,0,0,0,0
+696,no A in the first event,CD,AC,BCD,0,0,0,0
+697,B in the second event,AB,BCD,ABCD,0,0,0,0
+698,B in the second event,A,BCD,ABC,0,0,0,0
+699,target,ABD,C,BCD,1,1,1,1
+700,no C in the third event,AC,AC,BD,0,0,0,0
+701,no B in the third event,ABD,CD,C,0,0,0,0
+702,target,A,D,ABCD,1,1,1,1
+703,no C in the third event,ABC,C,ABD,0,0,0,0
+704,no A in the first event,D,C,BCD,0,0,0,0
+705,target,ABCD,D,ABC,1,1,1,1
+706,no A in the first event,CD,ACD,BC,0,0,0,0
+707,no C in the third event,ABCD,AC,BD,0,0,0,0
+708,no C in the third event,ACD,ACD,AB,0,0,0,0
+709,no A in the first event,CD,AC,BC,0,0,0,0
+710,no A in the first event,D,CD,ABC,0,0,0,0
+711,target,ABD,CD,BC,1,1,1,1
+712,no A in the first event,BC,CD,BCD,0,0,0,0
+713,B in the second event,AB,ABCD,ABCD,0,0,0,0
+714,no A in the first event,BCD,ACD,ABCD,0,0,0,0
+715,B in the second event,ABD,ABCD,ABCD,0,0,0,0
+716,B in the second event,ABCD,BC,ABCD,0,0,0,0
+717,target,A,ACD,ABC,1,1,1,1
+718,target,AC,AD,ABC,1,1,1,1
+719,no A in the first event,BC,ACD,ABCD,0,0,0,0
+720,no A in the first event,BC,CD,ABCD,0,0,0,0
+721,no A in the first event,BC,D,ABC,0,0,0,0
+722,no A in the first event,BD,C,ABCD,0,0,0,0
+723,no A in the first event,B,CD,BCD,0,0,0,0
+724,no A in the first event,C,C,ABC,0,0,0,0
+725,B in the second event,ACD,ABCD,ABCD,0,0,0,0
+726,B in the second event,ABD,BCD,ABC,0,0,0,0
+727,B in the second event,ABC,ABC,BC,0,0,0,0
+728,no B in the third event,ACD,ACD,AC,0,0,0,0
+729,no B in the third event,AB,ACD,CD,0,0,0,0
+730,target,ACD,C,ABC,1,1,1,1
+731,no A in the first event,D,D,BC,0,0,0,0
+732,no B in the third event,AD,C,ACD,0,0,0,0
+733,B in the second event,ABD,BCD,BC,0,0,0,0
+734,no C in the third event,AB,AD,B,0,0,0,0
+735,B in the second event,A,ABC,BC,0,0,0,0
+736,target,A,D,BCD,1,1,1,1
+737,target,ABC,ACD,BC,1,1,1,1
+738,no C or D in the second event,AD,A,BC,0,0,0,0
+739,no A in the first event,B,C,ABCD,0,0,0,0
+740,no B in the third event,ABC,C,C,0,0,0,0
+741,no B in the third event,ACD,AD,CD,0,0,0,0
+742,no C in the third event,ABC,AC,ABD,0,0,0,0
+743,no C or D in the second event,A,A,BC,0,0,0,0
+744,no A in the first event,B,D,BC,0,0,0,0
+745,B in the second event,A,BC,ABC,0,0,0,0
+746,target,ABC,CD,ABCD,1,1,1,1
+747,no A in the first event,BCD,AC,BCD,0,0,0,0
+748,no A in the first event,B,AD,BC,0,0,0,0
+749,no A in the first event,D,CD,BCD,0,0,0,0
+750,B in the second event,AD,ABD,ABCD,0,0,0,0
+751,no B in the third event,AB,AD,C,0,0,0,0
+752,no C in the third event,A,CD,ABD,0,0,0,0
+753,target,AB,D,ABC,1,1,1,1
+754,target,ABCD,CD,ABC,1,1,1,1
+755,target,AD,AC,BCD,1,1,1,1
+756,no B in the third event,ABD,C,C,0,0,0,0
+757,no A in the first event,BC,ACD,ABC,0,0,0,0
+758,no A in the first event,B,D,BCD,0,0,0,0
+759,no B in the third event,AD,AC,AC,0,0,0,0
+760,no C in the third event,AD,AC,ABD,0,0,0,0
+761,no C in the third event,ACD,CD,ABD,0,0,0,0
+762,no B in the third event,AD,AC,C,0,0,0,0
+763,no C in the third event,ABC,AC,B,0,0,0,0
+764,no B in the third event,ABCD,AC,AC,0,0,0,0
+765,no A in the first event,BCD,C,ABCD,0,0,0,0
+766,B in the second event,A,BC,ABCD,0,0,0,0
+767,no B in the third event,ACD,C,ACD,0,0,0,0
+768,no C in the third event,ABD,AD,ABD,0,0,0,0
+769,target,ABD,D,BCD,1,1,1,1
+770,no C in the third event,ABC,ACD,ABD,0,0,0,0
+771,no A in the first event,CD,D,ABCD,0,0,0,0
+772,no B in the third event,ABD,CD,AC,0,0,0,0
+773,no A in the first event,C,D,BC,0,0,0,0
+774,B in the second event,AC,BC,BCD,0,0,0,0
+775,B in the second event,ABCD,ABC,ABC,0,0,0,0
+776,no C in the third event,ABC,ACD,B,0,0,0,0
+777,no C in the third event,AD,C,AB,0,0,0,0
+778,no C or D in the second event,ABC,A,ABCD,0,0,0,0
+779,B in the second event,ABCD,BD,BC,0,0,0,0
+780,no A in the first event,D,C,ABC,0,0,0,0
+781,no C in the third event,A,C,B,0,0,0,0
+782,no C in the third event,AC,D,B,0,0,0,0
+783,B in the second event,AB,ABCD,ABC,0,0,0,0
+784,target,AB,C,BCD,1,1,1,1
+785,B in the second event,ABC,BD,ABCD,0,0,0,0
+786,no A in the first event,BD,C,BC,0,0,0,0
+787,no C in the third event,A,C,ABD,0,0,0,0
+788,no B in the third event,AB,CD,CD,0,0,0,0
+789,no C in the third event,ABD,AC,AB,0,0,0,0
+790,no C in the third event,AB,CD,BD,0,0,0,0
+791,no B in the third event,ACD,AD,ACD,0,0,0,0
+792,target,AB,C,BC,1,1,1,1
+793,target,A,ACD,BC,1,1,1,1
+794,B in the second event,ABCD,ABCD,BCD,0,0,0,0
+795,target,AB,CD,BC,1,1,1,1
+796,no B in the third event,AD,D,C,0,0,0,0
+797,B in the second event,ABD,BC,ABCD,0,0,0,0
+798,B in the second event,AC,BCD,ABCD,0,0,0,0
+799,B in the second event,AD,BC,ABC,0,0,0,0
+800,B in the second event,ABD,ABD,ABCD,0,0,0,0
+801,no B in the third event,AC,C,ACD,0,0,0,0
+802,no B in the third event,ABC,D,AC,0,0,0,0
+803,no C in the third event,AD,CD,ABD,0,0,0,0
+804,no A in the first event,C,CD,BC,0,0,0,0
+805,no C in the third event,AC,C,ABD,0,0,0,0
+806,no C in the third event,ABC,D,AB,0,0,0,0
+807,target,AD,AC,ABCD,1,1,1,1
+808,target,ABCD,C,BC,1,1,1,1
+809,no A in the first event,D,ACD,BCD,0,0,0,0
+810,no C in the third event,A,ACD,AB,0,0,0,0
+811,no A in the first event,BCD,D,BCD,0,0,0,0
+812,no C in the third event,AD,AC,B,0,0,0,0
+813,target,AD,AC,ABC,1,1,1,1
+814,no B in the third event,AB,ACD,C,0,0,0,0
+815,no C in the third event,ACD,C,ABD,0,0,0,0
+816,no A in the first event,C,AC,BC,0,0,0,0
+817,no B in the third event,ABCD,C,AC,0,0,0,0
+818,no C in the third event,ACD,AD,AB,0,0,0,0
+819,target,AB,AD,ABCD,1,1,1,1
+820,B in the second event,ABCD,ABC,ABCD,0,0,0,0
+821,no A in the first event,BD,AC,ABC,0,0,0,0
+822,no A in the first event,B,CD,ABCD,0,0,0,0
+823,no B in the third event,ABC,ACD,C,0,0,0,0
+824,no C or D in the second event,AB,A,BC,0,0,0,0
+825,target,AC,ACD,ABCD,1,1,1,1
+826,no A in the first event,BC,C,BC,0,0,0,0
+827,target,A,D,ABC,1,1,1,1
+828,no B in the third event,AC,ACD,AC,0,0,0,0
+829,no A in the first event,BCD,CD,BCD,0,0,0,0
+830,target,AD,D,ABC,1,1,1,1
+831,no B in the third event,ABD,ACD,ACD,0,0,0,0
+832,no B in the third event,AC,D,AC,0,0,0,0
+833,target,AD,ACD,BC,1,1,1,1
+834,B in the second event,ABD,BC,ABC,0,0,0,0
+835,target,ABC,AD,ABC,1,1,1,1
+836,no C in the third event,ABD,D,AB,0,0,0,0
+837,no C in the third event,AC,AD,BD,0,0,0,0
+838,B in the second event,ABD,ABC,BCD,0,0,0,0
+839,no C in the third event,ACD,C,B,0,0,0,0
+840,no C in the third event,A,CD,AB,0,0,0,0
+841,no B in the third event,A,CD,CD,0,0,0,0
+842,no C in the third event,ABD,AC,ABD,0,0,0,0
+843,no B in the third event,ABD,CD,ACD,0,0,0,0
+844,no A in the first event,BC,AD,ABC,0,0,0,0
+845,no C in the third event,AC,C,B,0,0,0,0
+846,B in the second event,A,BCD,ABCD,0,0,0,0
+847,target,A,CD,BCD,1,1,1,1
+848,B in the second event,AD,BCD,ABCD,0,0,0,0
+849,B in the second event,ACD,ABC,BC,0,0,0,0
+850,no B in the third event,ABC,AD,ACD,0,0,0,0
+851,target,ABCD,AC,BC,1,1,1,1
+852,target,ABC,CD,BC,1,1,1,1
+853,no B in the third event,AC,ACD,CD,0,0,0,0
+854,target,ABD,CD,ABC,1,1,1,1
+855,B in the second event,AC,ABD,BC,0,0,0,0
+856,target,ABCD,D,ABCD,1,1,1,1
+857,B in the second event,ACD,BCD,ABC,0,0,0,0
+858,target,ACD,CD,BC,1,1,1,1
+859,no C in the third event,ABC,AD,AB,0,0,0,0
+860,target,ABC,D,ABCD,1,1,1,1
+861,target,ACD,AC,BCD,1,1,1,1
+862,B in the second event,A,ABD,ABCD,0,0,0,0
+863,no C in the third event,ABD,AD,B,0,0,0,0
+864,no C in the third event,A,AD,B,0,0,0,0
+865,B in the second event,AD,BD,ABCD,0,0,0,0
+866,no A in the first event,BD,D,BC,0,0,0,0
+867,no A in the first event,D,D,ABCD,0,0,0,0
+868,B in the second event,AC,ABD,BCD,0,0,0,0
+869,no B in the third event,ACD,AC,AC,0,0,0,0
+870,no A in the first event,D,ACD,BC,0,0,0,0
+871,no B in the third event,ABCD,ACD,C,0,0,0,0
+872,no A in the first event,CD,D,BC,0,0,0,0
+873,B in the second event,ABCD,BC,ABC,0,0,0,0
+874,B in the second event,ABCD,BCD,BCD,0,0,0,0
+875,B in the second event,ABC,ABD,ABCD,0,0,0,0
+876,no B in the third event,AC,D,CD,0,0,0,0
+877,target,AD,ACD,ABC,1,1,1,1
+878,no C or D in the second event,ACD,A,BCD,0,0,0,0
+879,B in the second event,AC,ABD,ABCD,0,0,0,0
+880,no A in the first event,BD,AC,BCD,0,0,0,0
+881,no A in the first event,CD,CD,ABC,0,0,0,0
+882,target,AC,AC,ABC,1,1,1,1
+883,target,ABC,AD,BC,1,1,1,1
+884,no B in the third event,A,ACD,AC,0,0,0,0
+885,B in the second event,AB,ABD,ABC,0,0,0,0
+886,B in the second event,ACD,BC,BCD,0,0,0,0
+887,target,ABD,CD,ABCD,1,1,1,1
+888,no C in the third event,AB,C,ABD,0,0,0,0
+889,no B in the third event,ACD,CD,ACD,0,0,0,0
+890,no C in the third event,AB,ACD,AB,0,0,0,0
+891,no B in the third event,AC,AC,CD,0,0,0,0
+892,B in the second event,AC,ABCD,BCD,0,0,0,0
+893,B in the second event,AD,BCD,BC,0,0,0,0
+894,no C in the third event,ABCD,CD,BD,0,0,0,0
+895,no A in the first event,BC,D,BC,0,0,0,0
+896,no B in the third event,AC,AD,ACD,0,0,0,0
+897,target,ACD,AD,ABCD,1,1,1,1
+898,no C in the third event,AD,CD,BD,0,0,0,0
+899,no C or D in the second event,ABC,A,BC,0,0,0,0
+900,B in the second event,ABD,BC,BC,0,0,0,0
+901,no A in the first event,BD,AD,BC,0,0,0,0
+902,target,AB,AC,BCD,1,1,1,1
+903,no B in the third event,ABC,ACD,ACD,0,0,0,0
+904,no B in the third event,A,CD,C,0,0,0,0
+905,no C in the third event,ABC,AC,BD,0,0,0,0
+906,target,A,CD,BC,1,1,1,1
+907,no C in the third event,ABD,ACD,BD,0,0,0,0
+908,no C in the third event,ABC,D,B,0,0,0,0
+909,B in the second event,A,ABCD,ABCD,0,0,0,0
+910,no C in the third event,AD,C,BD,0,0,0,0
+911,target,AB,D,BC,1,1,1,1
+912,no B in the third event,ABD,C,CD,0,0,0,0
+913,B in the second event,ABCD,BC,BC,0,0,0,0
+914,target,ABC,AD,ABCD,1,1,1,1
+915,no A in the first event,B,D,ABC,0,0,0,0
+916,no B in the third event,AB,C,ACD,0,0,0,0
+917,B in the second event,ABD,BC,BCD,0,0,0,0
+918,target,ACD,ACD,ABCD,1,1,1,1
+919,no B in the third event,ABC,AC,C,0,0,0,0
+920,no B in the third event,AC,AD,AC,0,0,0,0
+921,no C in the third event,ABC,AD,B,0,0,0,0
+922,no A in the first event,B,ACD,BC,0,0,0,0
+923,no C in the third event,ABC,C,BD,0,0,0,0
+924,no A in the first event,C,ACD,ABCD,0,0,0,0
+925,B in the second event,AD,BD,ABC,0,0,0,0
+926,no C in the third event,AC,D,ABD,0,0,0,0
+927,no A in the first event,C,AD,BC,0,0,0,0
+928,target,ABCD,C,ABC,1,1,1,1
+929,target,ABC,D,BCD,1,1,1,1
+930,target,A,AD,ABC,1,1,1,1
+931,B in the second event,AB,BC,BCD,0,0,0,0
+932,target,A,AD,BCD,1,1,1,1
+933,no B in the third event,AD,AC,CD,0,0,0,0
+934,B in the second event,ABC,BC,ABCD,0,0,0,0
+935,no B in the third event,ABC,AD,CD,0,0,0,0
+936,no B in the third event,A,CD,AC,0,0,0,0
+937,no B in the third event,ABCD,ACD,ACD,0,0,0,0
+938,B in the second event,ABC,ABCD,BCD,0,0,0,0
+939,no C or D in the second event,ABD,A,ABC,0,0,0,0
+940,B in the second event,AB,BD,BC,0,0,0,0
+941,no A in the first event,C,C,BCD,0,0,0,0
+942,target,ABC,AC,ABC,1,1,1,1
+943,no A in the first event,BCD,C,BCD,0,0,0,0
+944,no C in the third event,A,CD,B,0,0,0,0
+945,no C in the third event,AD,CD,AB,0,0,0,0
+946,target,ABC,D,BC,1,1,1,1
+947,B in the second event,A,BCD,BC,0,0,0,0
+948,B in the second event,AB,ABC,BCD,0,0,0,0
+949,target,A,CD,ABCD,1,1,1,1
+950,B in the second event,AD,BD,BC,0,0,0,0
+951,B in the second event,AD,ABC,BC,0,0,0,0
+952,no C in the third event,A,ACD,ABD,0,0,0,0
+953,target,A,AC,BCD,1,1,1,1
+954,target,AB,AD,ABC,1,1,1,1
+955,no A in the first event,BD,ACD,ABCD,0,0,0,0
+956,no B in the third event,ABCD,CD,AC,0,0,0,0
+957,B in the second event,A,BD,ABCD,0,0,0,0
+958,B in the second event,ABC,BC,BC,0,0,0,0
+959,no C or D in the second event,AD,A,BCD,0,0,0,0
+960,B in the second event,A,ABCD,BC,0,0,0,0
+961,no C in the third event,ABC,C,B,0,0,0,0
+962,B in the second event,ACD,ABCD,BC,0,0,0,0
+963,B in the second event,A,ABC,BCD,0,0,0,0
+964,no B in the third event,A,AD,ACD,0,0,0,0
+965,no B in the third event,ABD,D,CD,0,0,0,0
+966,target,AD,AC,BC,1,1,1,1
+967,no A in the first event,D,D,BCD,0,0,0,0
+968,B in the second event,AC,BD,ABCD,0,0,0,0
