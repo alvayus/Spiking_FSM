@@ -1286,7 +1286,7 @@ function highlightPython(src) {
 let codeCache = null;
 const CODE_KINDS = {
   network: { url: "/api/code", title: "PyNN code",
-    note: "One population per gate or latch and one projection per synapse, generated from the same netlist that the application simulates. Input spike times and parameters come from the <b>Simulate</b> tab." },
+    note: "The network built exactly as the application builds it (one population of spike sources, one population with every neuron, named by role, and one projection per kind of synapse, each synapse on its own commented line), generated from the same netlist that the application simulates. Input spike times and parameters come from the <b>Simulate</b> tab." },
   script: { url: "/api/script", title: "PyNN script of the simulation",
     note: "Stand-alone script with everything needed: the network written out as in the <b>Network</b> tab, the input spikes and parameters of this tab, the run, the comparison with the reference automaton and the saved results (spikes and a raster plot). It only needs PyNN with sPyNNaker. Run it on the computer connected to the SpiNNaker board: <code>python SCRIPT</code>." },
 };

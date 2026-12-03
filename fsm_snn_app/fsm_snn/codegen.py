@@ -1,9 +1,11 @@
 """Readable PyNN code of the network that implements a machine.
 
-The code spells the network out: one population per gate or latch, named after
-its role, and one projection per synapse with a comment that says what it does.
-It is generated from the same netlist (``builder.build``), so it is the exact
-network that the application simulates.
+The code builds the network exactly as the application does (``pynn_runner``): one
+population of spike sources, one population with every neuron (in the order of the
+netlist) and one projection per kind of synapse, and it runs in the same pieces.
+Each neuron gets a name after its role (its index in the population) and each
+synapse a line with a comment that says what it does. It is generated from the same
+netlist (``builder.build``), so it is the exact network that the application simulates.
 
 * Network tab (``generate_code``): the network, the input spikes and the run.
 * Simulate tab (``generate_code(..., simulation=True)``): the same code plus the
@@ -19,7 +21,7 @@ import re
 from .analysis import _expected_state_steps
 from .builder import INIT_STEP, build
 from .reference import run_reference
-from .pynn_runner import DEFAULT_WEIGHTS, neuron_params_for, time_scale_factor
+from .pynn_runner import DEFAULT_WEIGHTS, RUN_CHUNK_STEPS, neuron_params_for, time_scale_factor
 from .spec import normalise, option_to_text, validate
 
 
@@ -41,8 +43,10 @@ def generate_code(spec: dict, params: dict | None = None, simulation: bool = Fal
     st_by_id = {st["id"]: st for st in s["states"]}
     trans = {t["id"]: t for t in s["transitions"]}
 
-    # ---- names: one population per role ------------------------------------------
-    used = set()
+    # ---- names: one per role (an index in the population, or three for a latch) ------
+    used = {"sim", "cell", "connect", "inputs", "fsm", "SOURCE_SPIKES", "SYNAPSES", "STATE_NEURONS", "spikes",
+            "active_steps", "output_steps", "done", "idx", "train", "DT", "DURATION", "W_EXC", "W_INH",
+            "NEURON_PARAMS"}
 
     def unique(name):
         base, k = _ident(name), 2
@@ -57,7 +61,7 @@ def generate_code(spec: dict, params: dict | None = None, simulation: bool = Fal
     for i, src in enumerate(net.sources):
         src_var[i] = unique("in_" + src["label"]) if src["kind"] == "input" else unique("init")
     where = {}            # neuron index -> (population variable, index inside it)
-    pops = []             # (variable, size, comment)
+    pops = []             # (variable, neuron index, comment)
     latch_of = {}
     for sid, (n1, n2, n3) in net.latches.items():
         var = unique("latch_" + st_by_id[sid]["name"])
@@ -67,6 +71,9 @@ def generate_code(spec: dict, params: dict | None = None, simulation: bool = Fal
     bypass = net.architecture == "parallel"
     sname = lambda sid: st_by_id[sid]["name"] if sid in st_by_id else sid
     term_info = {n: (tid, k) for tid, k, n in net.terms}
+    n_options = {}        # AND gate conditions of each transition, as the builder made them
+    for tid, k, _ in net.terms:
+        n_options[tid] = max(n_options.get(tid, 0), k + 1)
     for i, n in enumerate(net.neurons):
         if i in where:
             continue
@@ -105,16 +112,22 @@ def generate_code(spec: dict, params: dict | None = None, simulation: bool = Fal
             t = trans[tid]
             a, b = st_by_id[t["from"]]["name"], st_by_id[t["to"]]["name"]
             via = n.get("via")
-            var = unique(f"AND_{a}_{b}" + (f"_{k + 1}" if len(t["options"]) > 1 else "")
+            var = unique(f"AND_{a}_{b}" + (f"_{k + 1}" if n_options[tid] > 1 else "")
                          + (f"_{ {'latch': 'latch', 'bypass 1': 'b1'}[via]}" if via else "") + (f"_{n['grp'] + 1}" if n.get("grp") else ""))
-            com = f"AND gate of {a} -> {b}: {option_to_text(n.get('cond', t['options'][k]))}" + (f" ({via})" if via else "")
+            com = f"AND gate of {a} -> {b}: {option_to_text(n['cond'] if 'cond' in n else t['options'][k])}" + (f" ({via})" if via else "")
         else:
             var, com = unique("output"), "output neuron"
         where[i] = (var, 0)
-        pops.append((var, 1, com))
+        pops.append((var, i, com))
+
+    def index_name(n):
+        var, j = where[n]
+        return f"{var}[{j}]" if n in latch_neurons else var
+
+    latch_neurons = {n for ns in net.latches.values() for n in ns}
 
     def ref(pre):
-        return (src_var[pre[1]], 0) if pre[0] == "src" else where[pre[1]]
+        return ("inputs", src_var[pre[1]]) if pre[0] == "src" else ("fsm", index_name(pre[1]))
 
     def name_of(pre):
         if pre[0] == "src":
@@ -210,8 +223,10 @@ def generate_code(spec: dict, params: dict | None = None, simulation: bool = Fal
     w(f"{c['neurons']} neurons and {c['synapses']} synapses ({c['excitatory']} excitatory, "
       f"{c['inhibitory']} inhibitory).")
     w("")
-    w("Every state is a latch of three neurons: index 0 is the set neuron (N1) and")
-    w("indices 1 and 2 are the ring neurons (N2, N3), which keep spiking while the state")
+    w("The network is built as in the application: one population of spike sources, one")
+    w("population with every neuron and one projection per kind of synapse. Each name below")
+    w("is the index of a neuron in that population. Every state is a latch of three neurons:")
+    w("the set neuron (N1) and the ring neurons (N2, N3), which keep spiking while the state")
     w("is active. Every synapse has weight 1 and a delay of one time step (longer delays go")
     w("through delay lines of relay neurons). No neuron ever receives two excitatory spikes")
     w("in the same step: OP is an OR of input relays that inhibit each other, and the other")
@@ -253,70 +268,100 @@ def generate_code(spec: dict, params: dict | None = None, simulation: bool = Fal
                                               if tsf > 1 else ")"))
     w("cell = sim.IF_curr_exp(**NEURON_PARAMS)")
     w("")
-    w("")
-    w("def connect(pre, post, receptor, conns):")
-    w('    """conns: list of (index in pre, index in post, delay in time steps)."""')
-    w('    weight = W_EXC if receptor == "excitatory" else W_INH')
-    w("    return sim.Projection(pre, post,")
-    w("                          sim.FromListConnector([(i, j, weight, d * DT) for i, j, d in conns]),")
-    w("                          synapse_type=sim.StaticSynapse(), receptor_type=receptor)")
-    w("")
-    w("")
     w("# ------------------------------------------------------------ spike sources")
+    w("# one population of spike sources (one per input, plus the initialisation source),")
+    w("# as in the application; each name is the index of a source in it")
+    w("SOURCE_SPIKES = [                  # time steps in which each source spikes")
     for i, src in enumerate(net.sources):
         if src["kind"] == "input":
-            times = [float(x) for x in inp["trains"].get(src["input"], [])]
-            w(f"{src_var[i]} = sim.Population(1, sim.SpikeSourceArray(spike_times=[[t * DT for t in {times!r}]]), label={src['label']!r})")
+            times = sorted(float(x) for x in inp["trains"].get(src["input"], []))
+            w(f"    {times!r},   # {src_var[i]}: input {src['label']}")
         else:
-            w(f"{src_var[i]} = sim.Population(1, sim.SpikeSourceArray(spike_times=[[{float(INIT_STEP)} * DT]]), label='init')"
-              "   # sets the states active at start")
+            w(f"    [{float(INIT_STEP)}],   # {src_var[i]}: sets the states active at start")
+    w("]")
+    w(", ".join(src_var[i] for i in range(len(net.sources))) + " = "
+      + ", ".join(str(i) for i in range(len(net.sources))))
+    w("inputs = sim.Population(len(SOURCE_SPIKES), sim.SpikeSourceArray(")
+    w('    spike_times=[[t * DT for t in steps] for steps in SOURCE_SPIKES]), label="inputs")')
     w("")
     w("# ------------------------------------------------------------ neurons")
-    for var, size, com in pops:
-        w(f"{var} = sim.Population({size}, cell, label={var!r})   # {com}")
+    w("# one population with every neuron, as in the application; each name is the index")
+    w("# of a neuron in it (three indices for a latch: [N1 set, N2 ring, N3 ring])")
+    decl = {}
+    for var, n, com in pops:
+        decl[n] = f"{var} = {n}   # {com}"
     for sid, var in latch_of.items():
         st = st_by_id[sid]
+        ns = net.latches[sid]
         extra = ", active at start" if st["initial"] else ""
-        w(f"{var} = sim.Population(3, cell, label={var!r})   # latch of state {st['name']}: [N1 set, N2 ring, N3 ring]{extra}")
+        decl[min(ns)] = f"{var} = {list(ns)!r}   # latch of state {st['name']}{extra}"
+    for n in sorted(decl):
+        w(decl[n])
+    w(f'fsm = sim.Population({len(net.neurons)}, cell, label="fsm")')
+    w('fsm.record("spikes")                # every neuron, as in the application')
+    w("")
+    w("# ------------------------------------------------------------ synapses")
+    w("# (index in the source population, index in fsm, delay in time steps), grouped as in")
+    w("# the application: one projection per source population and receptor")
+    groups = []
+    for pre, post, rec, delay in net.conns:
+        key = ("inputs" if pre[0] == "src" else "fsm", "excitatory" if rec == "exc" else "inhibitory")
+        if key not in groups:
+            groups.append(key)
+    w("SYNAPSES = {" + ", ".join(f"{k!r}: []" for k in groups) + "}")
+    w("")
+    w("")
+    w("def connect(pre, receptor, conns):")
+    w('    """pre: "inputs" or "fsm"; conns: list of (index in pre, index in fsm, delay in steps)."""')
+    w("    SYNAPSES[pre, receptor] += conns")
+    w("")
     w("")
     order = ["OP", "Delay lines", "NOT gates and delay neuron", "AND gates (transition terms)", "Inh.-based OR gates",
              "Latches", "Output"]
     for sec in order:
         if sec not in sections:
             continue
-        w(f"# ------------------------------------------------------------ {sec.lower()}")
+        w(f"# {sec.lower()}")
         latch_internal = {}
         for pre, post, rec, delay, com in sections[sec]:
-            (pv, pi), (qv, qi) = ref(pre), where[post]
+            (pp, pv), qv = ref(pre), index_name(post)
             receptor = "excitatory" if rec == "exc" else "inhibitory"
             if com == "internal connections of the latch":
-                latch_internal.setdefault((pv, receptor), []).append((pi, qi, delay))
+                latch_internal.setdefault((where[post][0], receptor), []).append((pv, qv, delay))
                 continue
-            w(f"connect({pv}, {qv}, {receptor!r}, [({pi}, {qi}, {delay})])   # {com}")
+            w(f"connect({pp!r}, {receptor!r}, [({pv}, {qv}, {delay})])   # {com}")
         for (var, receptor), conns in latch_internal.items():
             what = "N1 -> N2 (set), N2 <-> N3 (ring)" if receptor == "excitatory" else "the ring inhibits N1 (no second set)"
-            w(f"connect({var}, {var}, {receptor!r}, {conns!r})   # {what}")
+            w(f"connect('fsm', {receptor!r}, [" + ", ".join(f"({a}, {b}, {d})" for a, b, d in conns) + f"])   # {var}: {what}")
         w("")
+    w("for (pre, receptor), conns in SYNAPSES.items():")
+    w('    weight = W_EXC if receptor == "excitatory" else W_INH')
+    w('    sim.Projection(inputs if pre == "inputs" else fsm, fsm,')
+    w("                   sim.FromListConnector([(i, j, weight, d * DT) for i, j, d in conns]),")
+    w("                   synapse_type=sim.StaticSynapse(), receptor_type=receptor)")
+    w("")
     w("# ------------------------------------------------------------ run")
     w("# neurons whose spikes are each state: the ring of its latch (N2, N3)")
     w("STATE_NEURONS = {")
     for st in s["states"]:
-        w(f"    {st['name']!r}: [" + ", ".join(f"({where[n][0]}, {where[n][1]})" for n in net.states[st["id"]]) + "],")
+        w(f"    {st['name']!r}: [" + ", ".join(index_name(n) for n in net.states[st["id"]]) + "],")
     w("}")
-    w("recorded = {id(pop): pop for ns in STATE_NEURONS.values() for pop, _ in ns}")
-    w("for pop in recorded.values():")
-    w('    pop.record("spikes")')
-    if simulation and net.output is not None:
-        w(f'{where[net.output][0]}.record("spikes")')
-    w("sim.run(round(DURATION * DT, 6))   # rounded, or e.g. 163 * 0.9 ms would run one step more")
+    w("done = 0")
+    w(f"while done < DURATION:              # in pieces of {RUN_CHUNK_STEPS} steps, as in the application")
+    w(f"    n = min({RUN_CHUNK_STEPS}, DURATION - done)")
+    w("    sim.run(round(n * DT, 6))       # rounded, or e.g. 163 * 0.9 ms would run one step more")
+    w("    done += n")
     w("")
-    w('trains = {k: pop.get_data("spikes").segments[0].spiketrains for k, pop in recorded.items()}')
+    w("spikes = {}                         # index in fsm -> time steps in which it fires")
+    w('for k, train in enumerate(fsm.get_data("spikes").segments[0].spiketrains):')
+    w('    idx = int(train.annotations.get("source_index", k))')
+    w("    spikes[idx] = sorted(t for t in (int(round(float(x) / DT)) for x in train.magnitude) if t < DURATION)")
     w("active_steps = {}")
     w("for name, ns in STATE_NEURONS.items():")
-    w("    active_steps[name] = sorted({int(round(float(t) / DT)) for pop, j in ns for t in trains[id(pop)][j].magnitude})")
+    w("    active_steps[name] = sorted({t for j in ns for t in spikes.get(j, [])})")
     w('    print(f"{name}: active at steps {active_steps[name]}")')
     if simulation and net.output is not None:
-        w(f'output_steps = sorted(int(round(float(t) / DT)) for t in {where[net.output][0]}.get_data("spikes").segments[0].spiketrains[0].magnitude)')
+        w(f"output_steps = spikes.get({index_name(net.output)}, [])")
     w("sim.end()")
     if simulation:
         _comparison(w, s, net, inp, duration, slug)
@@ -372,7 +417,8 @@ def _comparison(w, s, net, inp, duration, slug):
     w("os.makedirs(folder, exist_ok=True)")
     w('with open(os.path.join(folder, "results.json"), "w") as f:')
     w("    json.dump(dict(dt=DT, duration=DURATION, offset=offset, events=EVENTS, active_steps=active_steps,")
-    w("                   missing=missing, extra=extra" + (", output_steps=output_steps" if out else "") + "), f, indent=1)")
+    w("                   missing=missing, extra=extra" + (", output_steps=output_steps" if out else "")
+      + ", spikes=spikes), f, indent=1)   # spikes: every neuron, by its index in fsm")
     w("try:")
     w("    import matplotlib")
     w('    matplotlib.use("Agg")')
