@@ -38,7 +38,7 @@ import random
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-APP = os.path.join(os.path.dirname(HERE), "fsm_snn_app")
+APP = os.path.join(os.path.dirname(os.path.dirname(HERE)), "fsm_snn_app")
 RESULTS = os.path.join(HERE, "results")
 sys.path.insert(0, APP)
 from fsm_snn.backends import available_backends, spinnaker_reachable  # noqa: E402

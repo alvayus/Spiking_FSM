@@ -1,11 +1,11 @@
 /venv/
 /.idea/
-*/reports/
+reports/
 __pycache__/
 /.venv/
 /fsm_snn_app/_site/
-/fsm_validation/new/
-/pattern_detection/new/
+/evaluation/*/new/
+/evaluation/full_check/
 
 # revised manuscript (under review): kept local
 docs/manuscript_revised.pdf
@@ -14,3 +14,6 @@ docs/review_points.pdf
 docs/response_to_reviewers.pdf
 docs/response_to_reviewers/
 docs/response_to_reviewers.zip
+
+# local backup of every experiment result (never pushed)
+/local_backup/

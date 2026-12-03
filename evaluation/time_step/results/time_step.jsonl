@@ -1,0 +1,292 @@
+{"test": "simple", "arch": "pipelined", "dt": 0.1, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 0.1, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 0.2, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 0.2, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 0.3, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 0.3, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 0.4, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 0.4, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 0.5, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 0.5, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 0.6, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 0.6, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 0.7, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 0.7, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 0.8, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 0.8, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 0.9, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 0.9, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 1.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 1.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 2.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 2.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 3.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 3.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 4.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 4.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 5.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 5.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 6.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 6.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 7.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 7.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 8.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 8.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 9.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 9.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 10.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 10.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 12.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 12.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 14.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 14.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 16.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 16.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 18.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 18.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 20.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 20.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 22.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 22.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 24.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 24.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 26.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 26.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 28.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 28.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 30.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 30.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 32.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 32.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 34.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 34.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 36.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 36.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 38.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 38.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 40.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 40.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 42.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 42.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 44.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 44.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 46.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 46.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 48.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 48.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 50.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 50.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 52.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 52.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 54.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 54.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 56.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 56.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 58.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 58.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 60.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 60.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 62.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 62.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 64.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 64.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 66.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 66.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 68.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 68.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 70.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 70.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 72.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 72.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 74.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 74.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 76.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 76.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 78.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 78.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 80.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 80.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 82.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 82.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 84.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 84.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 86.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 86.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 88.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 88.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 90.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 90.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 92.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 92.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 94.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 94.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 96.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 96.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 98.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 98.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "pipelined", "dt": 100.0, "simulator": "ideal", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true}
+{"test": "simple", "arch": "pipelined", "dt": 100.0, "simulator": "spinnaker", "events": 40, "steps": 196, "neurons": 23, "spikes": 467, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 0.1, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 0.1, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 0.2, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 0.2, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 0.3, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 0.3, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 0.4, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 0.4, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 0.5, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 0.5, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 0.6, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 0.6, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 0.7, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 0.7, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 0.8, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 0.8, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 0.9, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 0.9, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 1.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 1.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 2.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 2.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 3.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 3.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 4.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 4.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 5.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 5.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 6.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 6.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 7.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 7.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 8.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 8.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 9.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 9.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 10.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 10.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 12.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 12.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 14.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 14.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 16.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 16.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 18.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 18.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 20.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 20.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 22.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 22.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 24.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 24.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 26.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 26.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 28.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 28.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 30.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 30.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 32.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 32.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 34.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 34.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 36.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 36.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 38.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 38.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 40.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 40.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 42.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 42.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 44.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 44.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 46.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 46.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 48.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 48.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 50.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 50.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 52.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 52.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 54.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 54.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 56.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 56.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 58.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 58.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 60.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 60.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 62.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 62.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 64.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 64.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 66.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 66.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 68.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 68.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 70.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 70.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 72.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 72.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 74.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 74.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 76.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 76.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 78.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 78.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 80.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 80.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 82.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 82.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 84.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 84.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 86.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 86.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 88.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 88.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 90.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 90.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 92.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 92.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 94.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 94.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 96.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 96.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 98.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 98.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "simple", "arch": "parallel", "dt": 100.0, "simulator": "ideal", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true}
+{"test": "simple", "arch": "parallel", "dt": 100.0, "simulator": "spinnaker", "events": 40, "steps": 163, "neurons": 36, "spikes": 652, "reference_ok": true, "differing": 0}
+{"test": "complex", "arch": "pipelined", "dt": 0.1, "simulator": "ideal", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "pipelined", "dt": 0.1, "simulator": "spinnaker", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "pipelined", "dt": 0.2, "simulator": "ideal", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "pipelined", "dt": 0.2, "simulator": "spinnaker", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "pipelined", "dt": 0.5, "simulator": "ideal", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "pipelined", "dt": 0.5, "simulator": "spinnaker", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "pipelined", "dt": 1.0, "simulator": "ideal", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "pipelined", "dt": 1.0, "simulator": "spinnaker", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "pipelined", "dt": 2.0, "simulator": "ideal", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "pipelined", "dt": 2.0, "simulator": "spinnaker", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "pipelined", "dt": 5.0, "simulator": "ideal", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "pipelined", "dt": 5.0, "simulator": "spinnaker", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "pipelined", "dt": 10.0, "simulator": "ideal", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "pipelined", "dt": 10.0, "simulator": "spinnaker", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "pipelined", "dt": 50.0, "simulator": "ideal", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "pipelined", "dt": 50.0, "simulator": "spinnaker", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "pipelined", "dt": 100.0, "simulator": "ideal", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "pipelined", "dt": 100.0, "simulator": "spinnaker", "events": 120, "steps": 397, "neurons": 50, "spikes": 2189, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "parallel", "dt": 0.1, "simulator": "ideal", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "parallel", "dt": 0.1, "simulator": "spinnaker", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "parallel", "dt": 0.2, "simulator": "ideal", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "parallel", "dt": 0.2, "simulator": "spinnaker", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "parallel", "dt": 0.5, "simulator": "ideal", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "parallel", "dt": 0.5, "simulator": "spinnaker", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "parallel", "dt": 1.0, "simulator": "ideal", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "parallel", "dt": 1.0, "simulator": "spinnaker", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "parallel", "dt": 2.0, "simulator": "ideal", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "parallel", "dt": 2.0, "simulator": "spinnaker", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "parallel", "dt": 5.0, "simulator": "ideal", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "parallel", "dt": 5.0, "simulator": "spinnaker", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "parallel", "dt": 10.0, "simulator": "ideal", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "parallel", "dt": 10.0, "simulator": "spinnaker", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "parallel", "dt": 50.0, "simulator": "ideal", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "parallel", "dt": 50.0, "simulator": "spinnaker", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}
+{"test": "complex", "arch": "parallel", "dt": 100.0, "simulator": "ideal", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0}
+{"test": "complex", "arch": "parallel", "dt": 100.0, "simulator": "spinnaker", "events": 120, "steps": 159, "neurons": 68, "spikes": 2181, "reference_ok": true, "expected_detections": 17, "detections": 17, "false_detections": 0, "differing": 0}

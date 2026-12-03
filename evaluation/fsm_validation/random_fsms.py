@@ -37,7 +37,7 @@ import sys
 import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-APP = os.path.join(os.path.dirname(HERE), "fsm_snn_app")
+APP = os.path.join(os.path.dirname(os.path.dirname(HERE)), "fsm_snn_app")
 RESULTS = os.path.join(HERE, "results")
 sys.path.insert(0, os.path.join(APP, "tests"))
 sys.path.insert(0, APP)

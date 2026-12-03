@@ -1,6 +1,6 @@
 # Detection performance of the pattern detector
 
-Detection performance of the networks that the [Spiking FSM builder](../fsm_snn_app) generates for the
+Detection performance of the networks that the [Spiking FSM builder](../../fsm_snn_app) generates for the
 complex case of the paper, in both implementations (pipelined and parallel), in the ideal simulator
 and on SpiNNaker.
 
@@ -56,7 +56,7 @@ A test passes if:
 
 * All the target patterns are detected and there are no other detections.
 * The target patterns given by the conditions are the same as those given by the reference automaton
-  ([`reference.py`](../fsm_snn_app/fsm_snn/reference.py)).
+  ([`reference.py`](../../fsm_snn_app/fsm_snn/reference.py)).
 * The comparison of the application with the reference automaton finds no differences: active states
   after each event, final state and expected spikes of each state.
 * On SpiNNaker, every neuron gives exactly the same spikes as in the ideal simulator.
@@ -88,7 +88,7 @@ SpiNNaker (SpiNN-3 board, Python 3.10, sPyNNaker 7.3.0, PyNN 0.12.4):
 It needs Python 3.9 or later, but no SpiNNaker board and no packages. It takes about one second:
 
 ```
-cd pattern_detection
+cd evaluation/pattern_detection
 python pattern_detection.py run new/ideal --ideal
 ```
 
@@ -100,8 +100,8 @@ of the application. It takes less than one minute on a SpiNN-3 board. On Windows
 ```
 py -3.10 -m venv .venv
 .venv\Scripts\python -m pip install -r fsm_snn_app/requirements-optional.txt
-cd pattern_detection
-..\.venv\Scripts\python pattern_detection.py run new/spinnaker
+cd evaluation/pattern_detection
+..\..\.venv\Scripts\python pattern_detection.py run new/spinnaker
 ```
 
 Before starting, the script checks that PyNN is available and that the board answers.

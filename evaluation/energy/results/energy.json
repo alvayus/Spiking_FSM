@@ -1,0 +1,934 @@
+[
+ {
+  "network": "simple",
+  "arch": "pipelined",
+  "simulator": "ideal",
+  "neurons": 23,
+  "spacing": 3,
+  "idle_synaptic_per_step": 3.0,
+  "idle_uW": 9.938,
+  "runs": [
+   {
+    "seed": 1,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3149,
+    "reference_ok": true,
+    "power_uW": 31.42703777777778,
+    "event_nJ": 64.46711333333333,
+    "event_synaptic": 13.103333333333333
+   },
+   {
+    "seed": 2,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3142,
+    "reference_ok": true,
+    "power_uW": 31.412153333333332,
+    "event_nJ": 64.42246,
+    "event_synaptic": 13.15
+   },
+   {
+    "seed": 3,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3138,
+    "reference_ok": true,
+    "power_uW": 31.375786666666666,
+    "event_nJ": 64.31336,
+    "event_synaptic": 13.09
+   },
+   {
+    "seed": 4,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3141,
+    "reference_ok": true,
+    "power_uW": 31.34218222222222,
+    "event_nJ": 64.21254666666667,
+    "event_synaptic": 12.963333333333333
+   },
+   {
+    "seed": 5,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3144,
+    "reference_ok": true,
+    "power_uW": 31.4388,
+    "event_nJ": 64.5024,
+    "event_synaptic": 13.12
+   },
+   {
+    "seed": 6,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3155,
+    "reference_ok": true,
+    "power_uW": 31.5425,
+    "event_nJ": 64.8135,
+    "event_synaptic": 13.25
+   },
+   {
+    "seed": 7,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3149,
+    "reference_ok": true,
+    "power_uW": 31.438080000000003,
+    "event_nJ": 64.50023999999999,
+    "event_synaptic": 13.113333333333333
+   },
+   {
+    "seed": 8,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3152,
+    "reference_ok": true,
+    "power_uW": 31.435200000000002,
+    "event_nJ": 64.4916,
+    "event_synaptic": 13.086666666666666
+   },
+   {
+    "seed": 9,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3151,
+    "reference_ok": true,
+    "power_uW": 31.49437111111111,
+    "event_nJ": 64.66911333333333,
+    "event_synaptic": 13.173333333333334
+   },
+   {
+    "seed": 10,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3153,
+    "reference_ok": true,
+    "power_uW": 31.511893333333333,
+    "event_nJ": 64.72168,
+    "event_synaptic": 13.243333333333334
+   }
+  ]
+ },
+ {
+  "network": "simple",
+  "arch": "pipelined",
+  "simulator": "spinnaker",
+  "neurons": 23,
+  "spacing": 3,
+  "idle_synaptic_per_step": 3.0,
+  "idle_uW": 9.938,
+  "runs": [
+   {
+    "seed": 1,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3149,
+    "reference_ok": true,
+    "power_uW": 31.42703777777778,
+    "event_nJ": 64.46711333333333,
+    "event_synaptic": 13.103333333333333,
+    "differing": 0
+   },
+   {
+    "seed": 2,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3142,
+    "reference_ok": true,
+    "power_uW": 31.412153333333332,
+    "event_nJ": 64.42246,
+    "event_synaptic": 13.15,
+    "differing": 0
+   },
+   {
+    "seed": 3,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3138,
+    "reference_ok": true,
+    "power_uW": 31.375786666666666,
+    "event_nJ": 64.31336,
+    "event_synaptic": 13.09,
+    "differing": 0
+   },
+   {
+    "seed": 4,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3141,
+    "reference_ok": true,
+    "power_uW": 31.34218222222222,
+    "event_nJ": 64.21254666666667,
+    "event_synaptic": 12.963333333333333,
+    "differing": 0
+   },
+   {
+    "seed": 5,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3144,
+    "reference_ok": true,
+    "power_uW": 31.4388,
+    "event_nJ": 64.5024,
+    "event_synaptic": 13.12,
+    "differing": 0
+   },
+   {
+    "seed": 6,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3155,
+    "reference_ok": true,
+    "power_uW": 31.5425,
+    "event_nJ": 64.8135,
+    "event_synaptic": 13.25,
+    "differing": 0
+   },
+   {
+    "seed": 7,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3149,
+    "reference_ok": true,
+    "power_uW": 31.438080000000003,
+    "event_nJ": 64.50023999999999,
+    "event_synaptic": 13.113333333333333,
+    "differing": 0
+   },
+   {
+    "seed": 8,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3152,
+    "reference_ok": true,
+    "power_uW": 31.435200000000002,
+    "event_nJ": 64.4916,
+    "event_synaptic": 13.086666666666666,
+    "differing": 0
+   },
+   {
+    "seed": 9,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3151,
+    "reference_ok": true,
+    "power_uW": 31.49437111111111,
+    "event_nJ": 64.66911333333333,
+    "event_synaptic": 13.173333333333334,
+    "differing": 0
+   },
+   {
+    "seed": 10,
+    "events": 320,
+    "steps": 997,
+    "spikes": 3153,
+    "reference_ok": true,
+    "power_uW": 31.511893333333333,
+    "event_nJ": 64.72168,
+    "event_synaptic": 13.243333333333334,
+    "differing": 0
+   }
+  ],
+  "idle_differing": 0
+ },
+ {
+  "network": "simple",
+  "arch": "parallel",
+  "simulator": "ideal",
+  "neurons": 36,
+  "spacing": 1,
+  "idle_synaptic_per_step": 3.0,
+  "idle_uW": 9.938,
+  "runs": [
+   {
+    "seed": 1,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3896,
+    "reference_ok": true,
+    "power_uW": 119.31764,
+    "event_nJ": 109.37964,
+    "event_synaptic": 32.083333333333336
+   },
+   {
+    "seed": 2,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3890,
+    "reference_ok": true,
+    "power_uW": 119.39901333333333,
+    "event_nJ": 109.46101333333334,
+    "event_synaptic": 32.15
+   },
+   {
+    "seed": 3,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3899,
+    "reference_ok": true,
+    "power_uW": 119.54701333333334,
+    "event_nJ": 109.60901333333334,
+    "event_synaptic": 32.053333333333335
+   },
+   {
+    "seed": 4,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3887,
+    "reference_ok": true,
+    "power_uW": 118.87764666666666,
+    "event_nJ": 108.93964666666666,
+    "event_synaptic": 31.74
+   },
+   {
+    "seed": 5,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3911,
+    "reference_ok": true,
+    "power_uW": 119.94021333333333,
+    "event_nJ": 110.00221333333333,
+    "event_synaptic": 32.16
+   },
+   {
+    "seed": 6,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3886,
+    "reference_ok": true,
+    "power_uW": 119.03640666666666,
+    "event_nJ": 109.09840666666666,
+    "event_synaptic": 32.23
+   },
+   {
+    "seed": 7,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3909,
+    "reference_ok": true,
+    "power_uW": 119.66259333333333,
+    "event_nJ": 109.72459333333333,
+    "event_synaptic": 32.13333333333333
+   },
+   {
+    "seed": 8,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3899,
+    "reference_ok": true,
+    "power_uW": 119.13364666666666,
+    "event_nJ": 109.19564666666666,
+    "event_synaptic": 31.976666666666667
+   },
+   {
+    "seed": 9,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3889,
+    "reference_ok": true,
+    "power_uW": 119.29855333333333,
+    "event_nJ": 109.36055333333333,
+    "event_synaptic": 32.11666666666667
+   },
+   {
+    "seed": 10,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3897,
+    "reference_ok": true,
+    "power_uW": 119.55455333333333,
+    "event_nJ": 109.61655333333333,
+    "event_synaptic": 32.35333333333333
+   }
+  ]
+ },
+ {
+  "network": "simple",
+  "arch": "parallel",
+  "simulator": "spinnaker",
+  "neurons": 36,
+  "spacing": 1,
+  "idle_synaptic_per_step": 3.0,
+  "idle_uW": 9.938,
+  "runs": [
+   {
+    "seed": 1,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3896,
+    "reference_ok": true,
+    "power_uW": 119.31764,
+    "event_nJ": 109.37964,
+    "event_synaptic": 32.083333333333336,
+    "differing": 0
+   },
+   {
+    "seed": 2,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3890,
+    "reference_ok": true,
+    "power_uW": 119.39901333333333,
+    "event_nJ": 109.46101333333334,
+    "event_synaptic": 32.15,
+    "differing": 0
+   },
+   {
+    "seed": 3,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3899,
+    "reference_ok": true,
+    "power_uW": 119.54701333333334,
+    "event_nJ": 109.60901333333334,
+    "event_synaptic": 32.053333333333335,
+    "differing": 0
+   },
+   {
+    "seed": 4,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3887,
+    "reference_ok": true,
+    "power_uW": 118.87764666666666,
+    "event_nJ": 108.93964666666666,
+    "event_synaptic": 31.74,
+    "differing": 0
+   },
+   {
+    "seed": 5,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3911,
+    "reference_ok": true,
+    "power_uW": 119.94021333333333,
+    "event_nJ": 110.00221333333333,
+    "event_synaptic": 32.16,
+    "differing": 0
+   },
+   {
+    "seed": 6,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3886,
+    "reference_ok": true,
+    "power_uW": 119.03640666666666,
+    "event_nJ": 109.09840666666666,
+    "event_synaptic": 32.23,
+    "differing": 0
+   },
+   {
+    "seed": 7,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3909,
+    "reference_ok": true,
+    "power_uW": 119.66259333333333,
+    "event_nJ": 109.72459333333333,
+    "event_synaptic": 32.13333333333333,
+    "differing": 0
+   },
+   {
+    "seed": 8,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3899,
+    "reference_ok": true,
+    "power_uW": 119.13364666666666,
+    "event_nJ": 109.19564666666666,
+    "event_synaptic": 31.976666666666667,
+    "differing": 0
+   },
+   {
+    "seed": 9,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3889,
+    "reference_ok": true,
+    "power_uW": 119.29855333333333,
+    "event_nJ": 109.36055333333333,
+    "event_synaptic": 32.11666666666667,
+    "differing": 0
+   },
+   {
+    "seed": 10,
+    "events": 320,
+    "steps": 359,
+    "spikes": 3897,
+    "reference_ok": true,
+    "power_uW": 119.55455333333333,
+    "event_nJ": 109.61655333333333,
+    "event_synaptic": 32.35333333333333,
+    "differing": 0
+   }
+  ],
+  "idle_differing": 0
+ },
+ {
+  "network": "complex",
+  "arch": "pipelined",
+  "simulator": "ideal",
+  "neurons": 50,
+  "spacing": 3,
+  "idle_synaptic_per_step": 2.0,
+  "idle_uW": 9.614,
+  "runs": [
+   {
+    "seed": 1,
+    "events": 320,
+    "steps": 997,
+    "spikes": 5957,
+    "reference_ok": true,
+    "power_uW": 60.01873111111111,
+    "event_nJ": 151.21419333333333,
+    "event_synaptic": 46.88
+   },
+   {
+    "seed": 2,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6164,
+    "reference_ok": true,
+    "power_uW": 61.77521555555556,
+    "event_nJ": 156.48364666666666,
+    "event_synaptic": 48.13333333333333
+   },
+   {
+    "seed": 3,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6279,
+    "reference_ok": true,
+    "power_uW": 62.626617777777774,
+    "event_nJ": 159.03785333333335,
+    "event_synaptic": 48.32
+   },
+   {
+    "seed": 4,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6011,
+    "reference_ok": true,
+    "power_uW": 59.68022444444444,
+    "event_nJ": 150.19867333333335,
+    "event_synaptic": 46.21666666666667
+   },
+   {
+    "seed": 5,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6189,
+    "reference_ok": true,
+    "power_uW": 62.29459333333333,
+    "event_nJ": 158.04178,
+    "event_synaptic": 48.513333333333335
+   },
+   {
+    "seed": 6,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6186,
+    "reference_ok": true,
+    "power_uW": 61.708328888888886,
+    "event_nJ": 156.28298666666666,
+    "event_synaptic": 47.71666666666667
+   },
+   {
+    "seed": 7,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6277,
+    "reference_ok": true,
+    "power_uW": 62.51388888888889,
+    "event_nJ": 158.69966666666664,
+    "event_synaptic": 48.46
+   },
+   {
+    "seed": 8,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6140,
+    "reference_ok": true,
+    "power_uW": 61.22107111111111,
+    "event_nJ": 154.82121333333336,
+    "event_synaptic": 47.516666666666666
+   },
+   {
+    "seed": 9,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6110,
+    "reference_ok": true,
+    "power_uW": 61.105608888888895,
+    "event_nJ": 154.47482666666667,
+    "event_synaptic": 47.37
+   },
+   {
+    "seed": 10,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6064,
+    "reference_ok": true,
+    "power_uW": 60.78501555555555,
+    "event_nJ": 153.51304666666667,
+    "event_synaptic": 47.223333333333336
+   }
+  ]
+ },
+ {
+  "network": "complex",
+  "arch": "pipelined",
+  "simulator": "spinnaker",
+  "neurons": 50,
+  "spacing": 3,
+  "idle_synaptic_per_step": 2.0,
+  "idle_uW": 9.614,
+  "runs": [
+   {
+    "seed": 1,
+    "events": 320,
+    "steps": 997,
+    "spikes": 5957,
+    "reference_ok": true,
+    "power_uW": 60.01873111111111,
+    "event_nJ": 151.21419333333333,
+    "event_synaptic": 46.88,
+    "differing": 0
+   },
+   {
+    "seed": 2,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6164,
+    "reference_ok": true,
+    "power_uW": 61.77521555555556,
+    "event_nJ": 156.48364666666666,
+    "event_synaptic": 48.13333333333333,
+    "differing": 0
+   },
+   {
+    "seed": 3,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6279,
+    "reference_ok": true,
+    "power_uW": 62.626617777777774,
+    "event_nJ": 159.03785333333335,
+    "event_synaptic": 48.32,
+    "differing": 0
+   },
+   {
+    "seed": 4,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6011,
+    "reference_ok": true,
+    "power_uW": 59.68022444444444,
+    "event_nJ": 150.19867333333335,
+    "event_synaptic": 46.21666666666667,
+    "differing": 0
+   },
+   {
+    "seed": 5,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6189,
+    "reference_ok": true,
+    "power_uW": 62.29459333333333,
+    "event_nJ": 158.04178,
+    "event_synaptic": 48.513333333333335,
+    "differing": 0
+   },
+   {
+    "seed": 6,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6186,
+    "reference_ok": true,
+    "power_uW": 61.708328888888886,
+    "event_nJ": 156.28298666666666,
+    "event_synaptic": 47.71666666666667,
+    "differing": 0
+   },
+   {
+    "seed": 7,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6277,
+    "reference_ok": true,
+    "power_uW": 62.51388888888889,
+    "event_nJ": 158.69966666666664,
+    "event_synaptic": 48.46,
+    "differing": 0
+   },
+   {
+    "seed": 8,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6140,
+    "reference_ok": true,
+    "power_uW": 61.22107111111111,
+    "event_nJ": 154.82121333333336,
+    "event_synaptic": 47.516666666666666,
+    "differing": 0
+   },
+   {
+    "seed": 9,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6110,
+    "reference_ok": true,
+    "power_uW": 61.105608888888895,
+    "event_nJ": 154.47482666666667,
+    "event_synaptic": 47.37,
+    "differing": 0
+   },
+   {
+    "seed": 10,
+    "events": 320,
+    "steps": 997,
+    "spikes": 6064,
+    "reference_ok": true,
+    "power_uW": 60.78501555555555,
+    "event_nJ": 153.51304666666667,
+    "event_synaptic": 47.223333333333336,
+    "differing": 0
+   }
+  ],
+  "idle_differing": 0
+ },
+ {
+  "network": "complex",
+  "arch": "parallel",
+  "simulator": "ideal",
+  "neurons": 68,
+  "spacing": 1,
+  "idle_synaptic_per_step": 2.0,
+  "idle_uW": 9.614,
+  "runs": [
+   {
+    "seed": 1,
+    "events": 320,
+    "steps": 359,
+    "spikes": 5980,
+    "reference_ok": true,
+    "power_uW": 192.80554,
+    "event_nJ": 183.19154,
+    "event_synaptic": 89.23333333333333
+   },
+   {
+    "seed": 2,
+    "events": 320,
+    "steps": 359,
+    "spikes": 6080,
+    "reference_ok": true,
+    "power_uW": 194.41382666666667,
+    "event_nJ": 184.79982666666666,
+    "event_synaptic": 90.2
+   },
+   {
+    "seed": 3,
+    "events": 320,
+    "steps": 359,
+    "spikes": 6095,
+    "reference_ok": true,
+    "power_uW": 194.21960666666666,
+    "event_nJ": 184.60560666666666,
+    "event_synaptic": 89.69
+   },
+   {
+    "seed": 4,
+    "events": 320,
+    "steps": 359,
+    "spikes": 5966,
+    "reference_ok": true,
+    "power_uW": 190.65439333333333,
+    "event_nJ": 181.04039333333333,
+    "event_synaptic": 87.87
+   },
+   {
+    "seed": 5,
+    "events": 320,
+    "steps": 359,
+    "spikes": 6066,
+    "reference_ok": true,
+    "power_uW": 195.00541333333334,
+    "event_nJ": 185.39141333333333,
+    "event_synaptic": 90.55
+   },
+   {
+    "seed": 6,
+    "events": 320,
+    "steps": 359,
+    "spikes": 6021,
+    "reference_ok": true,
+    "power_uW": 192.36156,
+    "event_nJ": 182.74756,
+    "event_synaptic": 89.29
+   },
+   {
+    "seed": 7,
+    "events": 320,
+    "steps": 359,
+    "spikes": 6100,
+    "reference_ok": true,
+    "power_uW": 194.97784,
+    "event_nJ": 185.36384,
+    "event_synaptic": 90.17
+   },
+   {
+    "seed": 8,
+    "events": 320,
+    "steps": 359,
+    "spikes": 6055,
+    "reference_ok": true,
+    "power_uW": 193.71451333333334,
+    "event_nJ": 184.10051333333334,
+    "event_synaptic": 89.38333333333334
+   },
+   {
+    "seed": 9,
+    "events": 320,
+    "steps": 359,
+    "spikes": 6021,
+    "reference_ok": true,
+    "power_uW": 192.4680666666667,
+    "event_nJ": 182.85406666666668,
+    "event_synaptic": 89.02333333333333
+   },
+   {
+    "seed": 10,
+    "events": 320,
+    "steps": 359,
+    "spikes": 5988,
+    "reference_ok": true,
+    "power_uW": 192.62756666666667,
+    "event_nJ": 183.0135666666667,
+    "event_synaptic": 89.01666666666667
+   }
+  ]
+ },
+ {
+  "network": "complex",
+  "arch": "parallel",
+  "simulator": "spinnaker",
+  "neurons": 68,
+  "spacing": 1,
+  "idle_synaptic_per_step": 2.0,
+  "idle_uW": 9.614,
+  "runs": [
+   {
+    "seed": 1,
+    "events": 320,
+    "steps": 359,
+    "spikes": 5980,
+    "reference_ok": true,
+    "power_uW": 192.80554,
+    "event_nJ": 183.19154,
+    "event_synaptic": 89.23333333333333,
+    "differing": 0
+   },
+   {
+    "seed": 2,
+    "events": 320,
+    "steps": 359,
+    "spikes": 6080,
+    "reference_ok": true,
+    "power_uW": 194.41382666666667,
+    "event_nJ": 184.79982666666666,
+    "event_synaptic": 90.2,
+    "differing": 0
+   },
+   {
+    "seed": 3,
+    "events": 320,
+    "steps": 359,
+    "spikes": 6095,
+    "reference_ok": true,
+    "power_uW": 194.21960666666666,
+    "event_nJ": 184.60560666666666,
+    "event_synaptic": 89.69,
+    "differing": 0
+   },
+   {
+    "seed": 4,
+    "events": 320,
+    "steps": 359,
+    "spikes": 5966,
+    "reference_ok": true,
+    "power_uW": 190.65439333333333,
+    "event_nJ": 181.04039333333333,
+    "event_synaptic": 87.87,
+    "differing": 0
+   },
+   {
+    "seed": 5,
+    "events": 320,
+    "steps": 359,
+    "spikes": 6066,
+    "reference_ok": true,
+    "power_uW": 195.00541333333334,
+    "event_nJ": 185.39141333333333,
+    "event_synaptic": 90.55,
+    "differing": 0
+   },
+   {
+    "seed": 6,
+    "events": 320,
+    "steps": 359,
+    "spikes": 6021,
+    "reference_ok": true,
+    "power_uW": 192.36156,
+    "event_nJ": 182.74756,
+    "event_synaptic": 89.29,
+    "differing": 0
+   },
+   {
+    "seed": 7,
+    "events": 320,
+    "steps": 359,
+    "spikes": 6100,
+    "reference_ok": true,
+    "power_uW": 194.97784,
+    "event_nJ": 185.36384,
+    "event_synaptic": 90.17,
+    "differing": 0
+   },
+   {
+    "seed": 8,
+    "events": 320,
+    "steps": 359,
+    "spikes": 6055,
+    "reference_ok": true,
+    "power_uW": 193.71451333333334,
+    "event_nJ": 184.10051333333334,
+    "event_synaptic": 89.38333333333334,
+    "differing": 0
+   },
+   {
+    "seed": 9,
+    "events": 320,
+    "steps": 359,
+    "spikes": 6021,
+    "reference_ok": true,
+    "power_uW": 192.4680666666667,
+    "event_nJ": 182.85406666666668,
+    "event_synaptic": 89.02333333333333,
+    "differing": 0
+   },
+   {
+    "seed": 10,
+    "events": 320,
+    "steps": 359,
+    "spikes": 5988,
+    "reference_ok": true,
+    "power_uW": 192.62756666666667,
+    "event_nJ": 183.0135666666667,
+    "event_synaptic": 89.01666666666667,
+    "differing": 0
+   }
+  ],
+  "idle_differing": 0
+ }
+]
