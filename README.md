@@ -199,7 +199,7 @@ python pattern_detection.py run new/ideal --ideal
 
 [`evaluation/parameter_sensitivity/`](evaluation/parameter_sensitivity) shows for which neuron and synapse parameters the networks of the pattern detector keep their Boolean behavior on SpiNNaker (1396 runs). It deduces the conditions from the equations of sPyNNaker and checks them changing the parameters one at a time, in pairs, all at once (systematically and at random), with a refractory period and with random mismatch of the weights.
 
-[`evaluation/scaling/`](evaluation/scaling) gives the neurons and synapses of n-state cyclic counters and detectors of sequences of n symbols (n = 2 to 10) and checks their 36 networks, [`evaluation/time_step/`](evaluation/time_step) checks the two test cases with time steps from 0.1 to 100 ms, and [`evaluation/energy/`](evaluation/energy) estimates their theoretical dynamic energy and power on Dynap-SE. The three run in the Ideal simulator and on SpiNNaker, or only in the Ideal simulator with `--ideal`.
+[`evaluation/scaling/`](evaluation/scaling) gives the neurons and synapses of n-state cyclic counters and detectors of sequences of n symbols (n = 2 to 10) and checks their 36 networks, [`evaluation/time_step/`](evaluation/time_step) checks the two test cases with time steps from 0.1 to 100 ms, [`evaluation/energy/`](evaluation/energy) estimates their theoretical dynamic energy and power on Dynap-SE, and [`evaluation/input_perturbation/`](evaluation/input_perturbation) tests the pattern detector with jittered, missing and spurious input spikes. The four run in the Ideal simulator and on SpiNNaker, or only in the Ideal simulator with `--ideal`.
 
 ### Known limitations
 

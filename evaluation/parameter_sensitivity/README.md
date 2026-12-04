@@ -212,7 +212,10 @@ evaluates the conditions for each of the 1076 runs without mismatch:
 The command `figure` draws the random combinations in the plane `(dV_E / threshold, dV_I / threshold)`,
 where conditions 1 and 2 define the shaded region, whatever the parameters that were changed. Every
 combination that preserves the Boolean behavior lies inside it, and none of those outside it does. The
-squares are combinations inside it that do not meet condition 3 or 4.
+squares are combinations inside it that do not meet condition 3 or 4. The crosses inside it are the 7
+combinations that meet the four conditions but do not preserve the Boolean behavior (see above): what
+remains of the spikes received over several time steps adds up, because some condition is very close to
+its limit or some time constant is long.
 
 ![Random combinations in the plane of conditions 1 and 2](results/region.png)
 
