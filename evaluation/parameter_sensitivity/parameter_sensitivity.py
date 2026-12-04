@@ -516,7 +516,7 @@ def figure(path, out):
     blue, orange, ink, muted, shade = "#2a78d6", "#eb6834", "#0b0b0b", "#52514e", "#e9e8e4"
     xs, ys = [q["x"] for q in points], [q["y"] for q in points]
     x0, x1, y0, y1 = min(xs) / 1.3, max(xs) * 1.3, min(ys) / 1.3, max(ys) * 1.3
-    fig, axes = plt.subplots(1, 2, figsize=(10, 4.2), sharey=True)
+    fig, axes = plt.subplots(2, 1, figsize=(8, 7.2), sharex=True)
     for ax, arch in zip(axes, ("pipelined", "parallel")):
         xx = np.logspace(0, math.log10(x1), 400)
         ax.fill_between(xx, np.maximum(xx - 1, y0), y1, color=shade, lw=0, zorder=0,
@@ -540,15 +540,15 @@ def figure(path, out):
         ax.set_xlim(x0, x1)
         ax.set_ylim(y0, y1)
         ax.set_title(arch.capitalize(), color=ink, fontsize=11)
-        ax.set_xlabel(r"$\Delta V_E / \theta$", color=ink)
+        ax.set_ylabel(r"$\Delta V_I / \theta$", color=ink)
         for side in ("top", "right"):
             ax.spines[side].set_visible(False)
         ax.tick_params(colors=muted)
-    axes[0].set_ylabel(r"$\Delta V_I / \theta$", color=ink)
+    axes[-1].set_xlabel(r"$\Delta V_E / \theta$", color=ink)
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="lower center", ncol=4, frameon=False, fontsize=8.5,
                handletextpad=0.3, columnspacing=1.2, markerscale=1.5)
-    fig.tight_layout(rect=(0, 0.07, 1, 1))
+    fig.tight_layout(rect=(0, 0.045, 1, 1))
     fig.savefig(out, dpi=200)
     for name in ("dot", "cross", "square"):
         print(f"{name:<7}", {a: sum(q["group"] == name and q["arch"] == a for q in points) for a in k})
